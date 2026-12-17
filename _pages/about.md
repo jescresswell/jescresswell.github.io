@@ -17,7 +17,7 @@ I have deep expertise in generative modelling - especially through the lens of t
 ### News:
 - Dec. 2027 - Two papers accepted to ICLR 2027 - one on [language diffusion models](https://jescresswell.github.io/publication/2027-04-lldms), and one on [privacy-preserving TFMs](https://jescresswell.github.io/publication/2027-04-tfmadaptations).
 - Nov. 2026 - Our paper on [privacy-preserving text-to-SQL](https://arxiv.org/abs/2509.23459) has been accepted to PETs 2027!
-- Oct. 2026 - I was named a Top Area Chair at NeurIPS for the second year in a row, and will be a Senior Area Chair at ICML 2027.
+- Oct. 2026 - I was named a [Top Area Chair](https://neurips.cc/Conferences/2026/ProgramCommittee) at NeurIPS for the second year in a row, and will be a Senior Area Chair at ICML 2027.
 - Sept. 2026 - Three more papers accepted to NeurIPS 2026, one on [agent error attribution](https://arxiv.org/abs/2605.06788), one on [fairness in conformal prediction](https://arxiv.org/abs/2605.14260), and a position paper on [interactions between aspects of trustworthy AI](https://arxiv.org/abs/2504.07170).
 - Aug. 2026 - I had three papers accepted to EMNLP 2026, on topics of [LLM training](https://arxiv.org/abs/2606.16154), [VLM evaluation](https://arxiv.org/abs/2605.27311), and [conformal language tasks](https://arxiv.org/abs/2609.03005).
 - July 2026 - I had one [paper](https://arxiv.org/abs/2607.12310) accepted to COLM 2026.
