@@ -10,7 +10,7 @@ venueshort: 'NeurIPS 2026'
 venue: 'Advances in Neural Information Processing Systems 2026'
 paperurl: 'https://arxiv.org/abs/2605.14260'
 pdf: 'https://arxiv.org/pdf/2605.14260'
-codeurl:
+codeurl: 'https://github.com/GreenPenguin001/group-cp-tradeoffs'
 videourl:
 slidesurl:
 citation: 'Ziang Gao, Pengqi Liu, Archer Yi Yang, Mouloud Belbahri, Jesse C. Cresswell, Masoud Asgharian. On the Burden of Achieving Fairness in Conformal Prediction. In Advances in Neural Information Processing Systems, volume 39, 2026'

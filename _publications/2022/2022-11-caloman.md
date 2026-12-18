@@ -10,7 +10,7 @@ venueshort: 'NeurIPS 2022 Workshop ML4PS'
 venue: 'NeurIPS 2022 Workshop on Machine Learning and the Physical Sciences'
 paperurl: 'https://arxiv.org/abs/2211.15380'
 pdf: 'https://arxiv.org/pdf/2211.15380.pdf'
-codeurl:
+codeurl: 'https://github.com/layer6ai-labs/calo-man'
 videourl: "https://www.youtube.com/watch?v=xk797Y8T18s"
 posterurl: "https://neurips.cc/media/PosterPDFs/NeurIPS%202022/56977.png"
 slidesurl: 

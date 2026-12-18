@@ -8,7 +8,7 @@ authors: 'Lorenzo Rossi, Kaif Shaikh, Albin Eiter, Dariush Wahdany, <b>Jesse C. 
 note:
 venueshort: 'ICLR 2027'
 venue: 'International Conference on Learning Representations 2027'
-paperurl:
+paperurl: 'https://openreview.net/forum?id=L0Kgn7Uyx4'
 pdf:
 codeurl:
 videourl:

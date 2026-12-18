@@ -5,7 +5,7 @@ permalink: /publication/2022-12-denoising-deep-generative-models
 excerpt: 
 date: 2022-11-30
 authors: 'Gabriel Loaiza-Ganem, Brendan Leigh Ross, Luhuan Wu, John P. Cunningham, <b>Jesse C. Cresswell</b>, and Anthony L. Caterini'
-note:
+note: 'Spotlight Presentation'
 venueshort: 'NeurIPS 2022 Workshop ICBINB'
 venue: 'NeurIPS 2022 Workshop on Understanding Deep Learning Through Empirical Falsification'
 paperurl: 'https://arxiv.org/abs/2212.01265'
