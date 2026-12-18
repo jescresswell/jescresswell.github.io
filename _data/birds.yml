@@ -5,7 +5,6 @@
 # Reserve solid colour for small field marks. Vary the pose and habitat by species.
 # Images default to 800 x 1000. Set width and height for other proportions.
 # Keep captions below the drawing unless its lower right corner is empty.
-# Use blueprint: true for line art that works with reversed light and dark tones.
 default: blue-jay
 sketches:
   blue-jay:
@@ -14,7 +13,6 @@ sketches:
     image: /images/birds/blue-jay-study.webp
     alt: Blue pencil outline of a blue jay perched on a branch with an orange maple leaf
     inset_caption: true
-    blueprint: true
 
   cardinal:
     name: Northern Cardinal
@@ -27,7 +25,6 @@ sketches:
     scientific: Melospiza melodia
     image: /images/birds/song-sparrow.webp
     alt: A streaked Song Sparrow singing from a slender stem among meadow grasses
-    blueprint: true
 
   black-capped-chickadee:
     name: Black-capped Chickadee
@@ -41,7 +38,6 @@ sketches:
     image: /images/birds/mallard.webp
     height: 800
     alt: A male Mallard landing beside cattails with wings raised and orange feet extended
-    blueprint: true
 
   long-tailed-duck:
     name: Long-tailed Duck
@@ -49,14 +45,12 @@ sketches:
     image: /images/birds/long-tailed-duck.webp
     height: 640
     alt: A male Long-tailed Duck in winter plumage riding a wave with two slender tail feathers arcing up behind it
-    blueprint: true
 
   downy-woodpecker:
     name: Downy Woodpecker
     scientific: Dryobates pubescens
     image: /images/birds/downy-woodpecker.webp
     alt: A male Downy Woodpecker bracing its tail against a birch trunk as it probes the bark
-    blueprint: true
 
   wild-turkey:
     name: Wild Turkey
@@ -64,7 +58,6 @@ sketches:
     image: /images/birds/wild-turkey.webp
     height: 800
     alt: A male Wild Turkey strutting beside an oak leaf and acorn with its tail spread in a fan
-    blueprint: true
 
   red-breasted-merganser:
     name: Red-breasted Merganser
@@ -72,21 +65,18 @@ sketches:
     image: /images/birds/red-breasted-merganser-flight.webp
     height: 640
     alt: A male Red-breasted Merganser banking over the waves with its green crest streaming behind it
-    blueprint: true
 
   american-robin:
     name: American Robin
     scientific: Turdus migratorius
     image: /images/birds/american-robin.webp
     alt: An American Robin standing in short grass with an earthworm dangling from its yellow bill
-    blueprint: true
 
   brown-creeper:
     name: Brown Creeper
     scientific: Certhia americana
     image: /images/birds/brown-creeper.webp
     alt: A Brown Creeper climbing a tree and probing a crack in the bark with its curved bill
-    blueprint: true
 
   pileated-woodpecker:
     name: Pileated Woodpecker
@@ -100,7 +90,6 @@ sketches:
     scientific: Sialia sialis
     image: /images/birds/eastern-bluebird.webp
     alt: A blue and rust-coloured male Eastern Bluebird looking down from a weathered fence post
-    blueprint: true
 
   red-necked-grebe:
     name: Red-necked Grebe
@@ -108,14 +97,12 @@ sketches:
     image: /images/birds/red-necked-grebe.webp
     height: 640
     alt: A Red-necked Grebe in breeding plumage gliding across still water, its red neck reflected below
-    blueprint: true
 
   red-winged-blackbird:
     name: Red-winged Blackbird
     scientific: Agelaius phoeniceus
     image: /images/birds/red-winged-blackbird.webp
     alt: A male Red-winged Blackbird singing on a cattail with wings spread to show its red and yellow shoulders
-    blueprint: true
 
   house-sparrow:
     name: House Sparrow
@@ -123,21 +110,18 @@ sketches:
     image: /images/birds/house-sparrow.webp
     height: 800
     alt: A male House Sparrow with a grey crown and black bib bending toward seeds on the pavement
-    blueprint: true
 
   american-goldfinch:
     name: American Goldfinch
     scientific: Spinus tristis
     image: /images/birds/american-goldfinch.webp
     alt: A yellow and black male American Goldfinch leaning down to pull a seed from a thistle
-    blueprint: true
 
   mourning-dove:
     name: Mourning Dove
     scientific: Zenaida macroura
     image: /images/birds/mourning-dove.webp
     alt: A Mourning Dove perched on a wire, its long pointed tail extending below its spotted wing
-    blueprint: true
 
   mute-swan:
     name: Mute Swan
@@ -145,7 +129,6 @@ sketches:
     image: /images/birds/mute-swan.webp
     height: 800
     alt: A Mute Swan gliding across the water with its neck bowed and wings slightly raised
-    blueprint: true
 
   killdeer:
     name: Killdeer
@@ -153,7 +136,6 @@ sketches:
     image: /images/birds/killdeer.webp
     height: 800
     alt: A Killdeer with two dark breast bands stepping between small pebbles
-    blueprint: true
 
   brown-headed-cowbird:
     name: Brown-headed Cowbird
@@ -161,7 +143,6 @@ sketches:
     image: /images/birds/brown-headed-cowbird.webp
     height: 800
     alt: A male Brown-headed Cowbird standing in short grass with its head tilted up
-    blueprint: true
 
   common-grackle:
     name: Common Grackle
@@ -169,7 +150,6 @@ sketches:
     image: /images/birds/common-grackle.webp
     height: 640
     alt: A golden-eyed Common Grackle banking above reeds with its long tail trailing behind
-    blueprint: true
 
   canada-goose:
     name: Canada Goose
@@ -177,15 +157,13 @@ sketches:
     image: /images/birds/canada-goose.webp
     height: 640
     alt: A Canada Goose flying over a lake with its wings raised and neck stretched forward
-    blueprint: true
 
   dark-eyed-junco:
-    name: Dark-eyed Junco (Slate-colored)
+    name: Dark-eyed Junco
     scientific: Junco hyemalis
     image: /images/birds/dark-eyed-junco.webp
     height: 800
     alt: A slate-colored Dark-eyed Junco with a pink bill standing among seeds and tiny tracks in the snow
-    blueprint: true
 
   european-starling:
     name: European Starling
@@ -193,28 +171,24 @@ sketches:
     image: /images/birds/european-starling.webp
     height: 800
     alt: A European Starling bending forward to probe the grass with its yellow bill
-    blueprint: true
 
   northern-yellow-warbler:
     name: Northern Yellow Warbler
     scientific: Setophaga aestiva
     image: /images/birds/northern-yellow-warbler.webp
     alt: A male Northern Yellow Warbler with chestnut breast streaks singing from a willow shoot
-    blueprint: true
 
   eastern-warbling-vireo:
     name: Eastern Warbling Vireo
     scientific: Vireo gilvus
     image: /images/birds/eastern-warbling-vireo.webp
     alt: An Eastern Warbling Vireo reaching toward a tiny green caterpillar under a leaf
-    blueprint: true
 
   baltimore-oriole:
     name: Baltimore Oriole
     scientific: Icterus galbula
     image: /images/birds/baltimore-oriole.webp
     alt: A male Baltimore Oriole hanging upside down to sip nectar from a crabapple blossom
-    blueprint: true
 
   grey-catbird:
     name: Grey Catbird
@@ -222,21 +196,18 @@ sketches:
     image: /images/birds/grey-catbird.webp
     height: 800
     alt: A Grey Catbird looking back beneath a bramble with rusty feathers visible under its raised tail
-    blueprint: true
 
   common-tern:
     name: Common Tern
     scientific: Sterna hirundo
     image: /images/birds/common-tern.webp
     alt: A Common Tern diving headfirst toward a minnow just below the surface of the lake
-    blueprint: true
 
   cliff-swallow:
     name: Cliff Swallow
     scientific: Petrochelidon pyrrhonota
     image: /images/birds/cliff-swallow.webp
     alt: A Cliff Swallow carrying a pellet of mud to its nest under a bridge
-    blueprint: true
 
   double-crested-cormorant:
     name: Double-crested Cormorant
@@ -244,7 +215,6 @@ sketches:
     image: /images/birds/double-crested-cormorant.webp
     height: 400
     alt: A Double-crested Cormorant seen from behind drying its outstretched wings on a lakeshore rock
-    blueprint: true
 
   trumpeter-swan:
     name: Trumpeter Swan
@@ -252,14 +222,12 @@ sketches:
     image: /images/birds/trumpeter-swan.webp
     height: 640
     alt: A Trumpeter Swan lifting its wings as its webbed feet skim the water beside marsh rushes
-    blueprint: true
 
   red-eyed-vireo:
     name: Red-eyed Vireo
     scientific: Vireo olivaceus
     image: /images/birds/red-eyed-vireo.webp
     alt: A Red-eyed Vireo weaving a strip of bark into a cup nest suspended from a forked twig
-    blueprint: true
 
   chipping-sparrow:
     name: Chipping Sparrow
@@ -267,7 +235,6 @@ sketches:
     image: /images/birds/chipping-sparrow.webp
     height: 800
     alt: A Chipping Sparrow with a rusty cap, dark eye stripe and plain breast foraging among pine needles
-    blueprint: true
 
   american-crow:
     name: American Crow
@@ -275,14 +242,12 @@ sketches:
     image: /images/birds/american-crow.webp
     height: 640
     alt: A smooth-throated American Crow striding toward a fallen acorn on a park path
-    blueprint: true
 
   common-raven:
     name: Common Raven
     scientific: Corvus corax
     image: /images/birds/common-raven.webp
     alt: A Common Raven with a heavy curved bill and shaggy throat perched on a ledge dotted with lichen
-    blueprint: true
 
   ovenbird:
     name: Ovenbird
@@ -290,14 +255,12 @@ sketches:
     image: /images/birds/ovenbird.webp
     height: 800
     alt: An Ovenbird with a spotted breast and orange crown stripe stepping over a dry oak leaf
-    blueprint: true
 
   ruby-throated-hummingbird:
     name: Ruby-throated Hummingbird
     scientific: Archilochus colubris
     image: /images/birds/ruby-throated-hummingbird.webp
     alt: A male Ruby-throated Hummingbird hovering at a drooping red columbine flower
-    blueprint: true
 
   chestnut-sided-warbler:
     name: Chestnut-sided Warbler
@@ -305,21 +268,18 @@ sketches:
     image: /images/birds/chestnut-sided-warbler.webp
     height: 640
     alt: A Chestnut-sided Warbler singing with its tail raised on a slender raspberry cane
-    blueprint: true
 
   peregrine-falcon:
     name: Peregrine Falcon
     scientific: Falco peregrinus
     image: /images/birds/peregrine-falcon.webp
     alt: A Peregrine Falcon leaning over the edge of a stone ledge high above city rooftops
-    blueprint: true
 
   tree-swallow:
     name: Tree Swallow
     scientific: Tachycineta bicolor
     image: /images/birds/tree-swallow.webp
     alt: A blue-green Tree Swallow holding a small feather on the roof of a wooden nest box
-    blueprint: true
 
   northern-house-wren:
     name: Northern House Wren
@@ -327,21 +287,18 @@ sketches:
     image: /images/birds/northern-house-wren.webp
     height: 800
     alt: A Northern House Wren singing on a dry twig with its barred tail raised
-    blueprint: true
 
   eastern-phoebe:
     name: Eastern Phoebe
     scientific: Sayornis phoebe
     image: /images/birds/eastern-phoebe-wire.webp
     alt: An Eastern Phoebe perched almost head-on with its bill closed, dark wings framing a pale breast and a gently notched tail hanging below the wire
-    blueprint: true
 
   great-blue-heron:
     name: Great Blue Heron
     scientific: Ardea herodias
     image: /images/birds/great-blue-heron.webp
     alt: A Great Blue Heron lifting one foot as it watches a minnow in shallow water beside a cattail
-    blueprint: true
 
   chimney-swift:
     name: Chimney Swift
@@ -349,7 +306,6 @@ sketches:
     image: /images/birds/chimney-swift.webp
     height: 640
     alt: A Chimney Swift banking above a brick chimney with its long curved wings outstretched
-    blueprint: true
 
   eastern-kingbird:
     name: Eastern Kingbird
@@ -357,7 +313,6 @@ sketches:
     image: /images/birds/eastern-kingbird.webp
     height: 800
     alt: An Eastern Kingbird perched upright on a fence post with a smooth dark crown, white breast and white-tipped tail
-    blueprint: true
 
   red-tailed-hawk:
     name: Red-tailed Hawk
@@ -365,7 +320,6 @@ sketches:
     image: /images/birds/red-tailed-hawk.webp
     height: 640
     alt: A Red-tailed Hawk banking above farmland with its broad wings spread and rusty tail fanned out
-    blueprint: true
 
   golden-crowned-kinglet:
     name: Golden-crowned Kinglet
@@ -373,7 +327,6 @@ sketches:
     image: /images/birds/golden-crowned-kinglet.webp
     height: 800
     alt: A Golden-crowned Kinglet clinging sideways to a spruce twig with its gold crown in view and its tail raised
-    blueprint: true
 
   ring-billed-gull:
     name: Ring-billed Gull
@@ -381,21 +334,18 @@ sketches:
     image: /images/birds/ring-billed-gull.webp
     height: 800
     alt: A Ring-billed Gull balancing on one yellow foot in shallow water beside a small shell
-    blueprint: true
 
   house-finch:
     name: House Finch
     scientific: Haemorhous mexicanus
     image: /images/birds/house-finch.webp
     alt: A male House Finch with a rosy throat holding a sunflower seed in its bill on the edge of a feeder
-    blueprint: true
 
   northern-rough-winged-swallow:
     name: Northern Rough-winged Swallow
     scientific: Stelgidopteryx serripennis
     image: /images/birds/northern-rough-winged-swallow.webp
     alt: A Northern Rough-winged Swallow seen from behind on a rock, head turned to the right and folded wingtips overlapping above its gently curved tail
-    blueprint: true
 
   green-heron:
     name: Green Heron
@@ -403,14 +353,12 @@ sketches:
     image: /images/birds/green-heron.webp
     height: 800
     alt: A Green Heron crouching on a log with its bill pointed toward the water beside a lily pad
-    blueprint: true
 
   red-bellied-woodpecker:
     name: Red-bellied Woodpecker
     scientific: Melanerpes carolinus
     image: /images/birds/red-bellied-woodpecker.webp
     alt: A Red-bellied Woodpecker gripping an oak trunk with its bill angled up and its barred wing folded against its side
-    blueprint: true
 
   bufflehead:
     name: Bufflehead
@@ -418,7 +366,6 @@ sketches:
     image: /images/birds/bufflehead.webp
     height: 640
     alt: A male Bufflehead swimming past a sliver of ice with a white fan-shaped patch behind its eye
-    blueprint: true
 
   turkey-vulture:
     name: Turkey Vulture
@@ -426,7 +373,6 @@ sketches:
     image: /images/birds/turkey-vulture.webp
     height: 800
     alt: A Turkey Vulture banking above a pine with its red head and two-toned underwings visible from below
-    blueprint: true
 
   bay-breasted-warbler:
     name: Bay-breasted Warbler
@@ -434,21 +380,18 @@ sketches:
     image: /images/birds/bay-breasted-warbler.webp
     height: 800
     alt: A male Bay-breasted Warbler with a chestnut crown and throat inspecting the tip of a spruce twig
-    blueprint: true
 
   great-crested-flycatcher:
     name: Great Crested Flycatcher
     scientific: Myiarchus crinitus
     image: /images/birds/great-crested-flycatcher.webp
     alt: A slender Great Crested Flycatcher perched upright with a lemon-yellow belly and a long rust-coloured tail
-    blueprint: true
 
   indigo-bunting:
     name: Indigo Bunting
     scientific: Passerina cyanea
     image: /images/birds/indigo-bunting.webp
     alt: A male Indigo Bunting lifting its head to sing from a bending goldenrod stalk
-    blueprint: true
 
   american-herring-gull:
     name: American Herring Gull
@@ -456,7 +399,6 @@ sketches:
     image: /images/birds/american-herring-gull.webp
     height: 800
     alt: An American Herring Gull with pink feet and a red spot on its lower bill striding along a dock beside a coil of rope
-    blueprint: true
 
   blue-grey-gnatcatcher:
     name: Blue-grey Gnatcatcher
@@ -464,7 +406,6 @@ sketches:
     image: /images/birds/blue-grey-gnatcatcher.webp
     height: 800
     alt: A Blue-grey Gnatcatcher with its long tail raised, gathering spider silk from a forked twig
-    blueprint: true
 
   great-egret:
     name: Great Egret
@@ -472,14 +413,12 @@ sketches:
     image: /images/birds/great-egret.webp
     height: 800
     alt: A Great Egret watching the shallows beside a lily pad, its long yellow bill angled towards the water
-    blueprint: true
 
   eastern-wood-pewee:
     name: Eastern Wood-Pewee
     scientific: Contopus virens
     image: /images/birds/eastern-wood-pewee.webp
     alt: An Eastern Wood-Pewee singing from a twig with a tuft of lichen at its tip
-    blueprint: true
 
   bald-eagle:
     name: Bald Eagle
@@ -487,7 +426,6 @@ sketches:
     image: /images/birds/bald-eagle.webp
     height: 800
     alt: A Bald Eagle swooping over a lake with wings raised and one foot skimming the surface
-    blueprint: true
 
   white-throated-sparrow:
     name: White-throated Sparrow
@@ -495,14 +433,12 @@ sketches:
     image: /images/birds/white-throated-sparrow.webp
     height: 800
     alt: A White-throated Sparrow with a striped crown and yellow marks in front of its eyes standing beside a curled oak leaf
-    blueprint: true
 
   hairy-woodpecker:
     name: Hairy Woodpecker
     scientific: Leuconotopicus villosus
     image: /images/birds/hairy-woodpecker.webp
     alt: A male Hairy Woodpecker probing tree bark with its long bill, showing the white stripe down its back
-    blueprint: true
 
   rock-pigeon:
     name: Rock Pigeon
@@ -510,7 +446,6 @@ sketches:
     image: /images/birds/rock-pigeon.webp
     height: 800
     alt: A Rock Pigeon stepping along a stone ledge with a green and violet neck and two dark wing bars
-    blueprint: true
 
   common-loon:
     name: Common Loon
@@ -518,14 +453,12 @@ sketches:
     image: /images/birds/common-loon.webp
     height: 800
     alt: A Common Loon gliding low in the water with a red eye, striped collar and checkered back
-    blueprint: true
 
   belted-kingfisher:
     name: Belted Kingfisher
     scientific: Megaceryle alcyon
     image: /images/birds/belted-kingfisher.webp
     alt: A female Belted Kingfisher with blue and chestnut breast bands looking down from a broken branch
-    blueprint: true
 
   osprey:
     name: Osprey
@@ -533,14 +466,12 @@ sketches:
     image: /images/birds/osprey.webp
     height: 800
     alt: An Osprey banking overhead with a small fish held headfirst in its talons
-    blueprint: true
 
   cedar-waxwing:
     name: Cedar Waxwing
     scientific: Bombycilla cedrorum
     image: /images/birds/cedar-waxwing.webp
     alt: A Cedar Waxwing tipping its head back with a red winterberry in its bill
-    blueprint: true
 
   northern-flicker:
     name: Northern Flicker
@@ -548,7 +479,6 @@ sketches:
     image: /images/birds/northern-flicker.webp
     height: 800
     alt: A male yellow-shafted Northern Flicker bending towards an ant on the ground
-    blueprint: true
 
   ring-necked-pheasant:
     name: Ring-necked Pheasant
@@ -556,7 +486,6 @@ sketches:
     image: /images/birds/ring-necked-pheasant.webp
     height: 800
     alt: A male Ring-necked Pheasant striding through dry grass with its long barred tail held level
-    blueprint: true
 
   yellow-rumped-warbler:
     name: Yellow-rumped Warbler
@@ -564,14 +493,12 @@ sketches:
     image: /images/birds/yellow-rumped-warbler.webp
     height: 800
     alt: A male Yellow-rumped Warbler looking back over its shoulder on a willow twig, its yellow rump visible between its wings
-    blueprint: true
 
   california-quail:
     name: California Quail
     scientific: Callipepla californica
     image: /images/birds/california-quail.webp
     alt: A male California Quail with a forward-drooping plume standing on a lichen-covered rock
-    blueprint: true
 
   black-billed-magpie:
     name: Black-billed Magpie
@@ -579,35 +506,30 @@ sketches:
     image: /images/birds/black-billed-magpie.webp
     height: 800
     alt: A Black-billed Magpie standing in profile beside a tuft of grass with long overlapping blue-green tail feathers
-    blueprint: true
 
   white-crowned-sparrow:
     name: White-crowned Sparrow
     scientific: Zonotrichia leucophrys
     image: /images/birds/white-crowned-sparrow.webp
     alt: A White-crowned Sparrow singing from a forked twig, showing its striped crown and pink bill
-    blueprint: true
 
   red-breasted-nuthatch:
     name: Red-breasted Nuthatch
     scientific: Sitta canadensis
     image: /images/birds/red-breasted-nuthatch.webp
     alt: A Red-breasted Nuthatch climbing headfirst down a pine trunk beside a patch of lichen
-    blueprint: true
 
   western-kingbird:
     name: Western Kingbird
     scientific: Tyrannus verticalis
     image: /images/birds/western-kingbird.webp
     alt: A Western Kingbird perched on a wire with a lemon-yellow belly and white edges along its dark tail
-    blueprint: true
 
   stellers-jay:
     name: Steller’s Jay
     scientific: Cyanocitta stelleri
     image: /images/birds/stellers-jay.webp
     alt: A Steller’s Jay looking over its shoulder on a fir branch, with a dark crest and a long barred blue tail
-    blueprint: true
 
   spotted-towhee:
     name: Spotted Towhee
@@ -615,7 +537,6 @@ sketches:
     image: /images/birds/spotted-towhee.webp
     height: 800
     alt: A male Spotted Towhee bending to inspect a curled oak leaf, showing its red eye and spotted wings
-    blueprint: true
 
   pacific-wren:
     name: Pacific Wren
@@ -623,7 +544,6 @@ sketches:
     image: /images/birds/pacific-wren.webp
     height: 800
     alt: A Pacific Wren leaning forward on a mossy log with its short barred tail raised
-    blueprint: true
 
   glaucous-winged-gull:
     name: Glaucous-winged Gull
@@ -631,21 +551,18 @@ sketches:
     image: /images/birds/glaucous-winged-gull.webp
     height: 800
     alt: A stocky Glaucous-winged Gull standing in profile on the shore, with pink legs and pale grey wingtips
-    blueprint: true
 
   willow-flycatcher:
     name: Willow Flycatcher
     scientific: Empidonax traillii
     image: /images/birds/willow-flycatcher.webp
     alt: A Willow Flycatcher looking up from a willow shoot, with two pale bars across its folded wing
-    blueprint: true
 
   swainsons-thrush:
     name: Swainson’s Thrush
     scientific: Catharus ustulatus
     image: /images/birds/swainsons-thrush.webp
     alt: A Swainson’s Thrush standing on a root beside a fiddlehead, with a buff eye ring and spotted breast
-    blueprint: true
 
   chestnut-backed-chickadee:
     name: Chestnut-backed Chickadee
@@ -653,7 +570,6 @@ sketches:
     image: /images/birds/chestnut-backed-chickadee.webp
     height: 800
     alt: A Chestnut-backed Chickadee leaning toward a bud on a hemlock sprig, its rust-coloured back visible
-    blueprint: true
 
   calliope-hummingbird:
     name: Calliope Hummingbird
@@ -661,7 +577,6 @@ sketches:
     image: /images/birds/calliope-hummingbird.webp
     height: 800
     alt: A male Calliope Hummingbird perched on a budding twig with magenta streaks on its throat
-    blueprint: true
 
   rufous-hummingbird:
     name: Rufous Hummingbird
@@ -669,14 +584,12 @@ sketches:
     image: /images/birds/rufous-hummingbird.webp
     height: 800
     alt: A male Rufous Hummingbird hovering with its bill in a coral honeysuckle flower
-    blueprint: true
 
   pine-siskin:
     name: Pine Siskin
     scientific: Spinus pinus
     image: /images/birds/pine-siskin.webp
     alt: A Pine Siskin holding a seed in its bill above a cluster of alder cones, with yellow flashes on its wing
-    blueprint: true
 
   wood-duck:
     name: Wood Duck
@@ -684,7 +597,6 @@ sketches:
     image: /images/birds/wood-duck.webp
     height: 800
     alt: A male Wood Duck swimming beside a lily pad, with a green crest and a chestnut breast
-    blueprint: true
 
   bewicks-wren:
     name: Bewick’s Wren
@@ -692,4 +604,3 @@ sketches:
     image: /images/birds/bewicks-wren.webp
     height: 800
     alt: A Bewick’s Wren on a weathered fence post with a white eyebrow and a long barred tail tilted upwards
-    blueprint: true

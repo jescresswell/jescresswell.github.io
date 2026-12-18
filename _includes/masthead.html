@@ -13,9 +13,5 @@
           {% elsif page.collection == 'talks' and item.url == '/talks/' %}aria-current="location"{% endif %}>{{ item.title }}</a>
       {% endfor %}
     </nav>
-    <button type="button" class="theme-toggle" hidden aria-label="Dark mode" aria-pressed="false">
-      {% include icon.html name="moon" %}
-      {% include icon.html name="sun" %}
-    </button>
   </div>
 </header>

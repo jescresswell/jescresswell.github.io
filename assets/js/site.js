@@ -1,14 +1,3 @@
-const root = document.documentElement;
-const theme = document.querySelector('.theme-toggle');
-theme.hidden = false;
-theme.setAttribute('aria-pressed', root.dataset.theme === 'dark');
-theme.addEventListener('click', () => {
-  const dark = root.dataset.theme !== 'dark';
-  root.dataset.theme = dark ? 'dark' : 'light';
-  theme.setAttribute('aria-pressed', dark);
-  try { localStorage.setItem('theme', root.dataset.theme); } catch {}
-});
-
 const printButton = document.querySelector('[data-print]');
 if (printButton) {
   printButton.hidden = false;

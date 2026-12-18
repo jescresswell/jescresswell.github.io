@@ -9,7 +9,7 @@
   {% endif %}
 {% endif %}
 <figure class="bird{% if bird.inset_caption %} bird--inset{% endif %}">
-  <img src="{{ bird.image | relative_url | escape }}"{% if bird.blueprint %} class="blueprint"{% endif %}
+  <img src="{{ bird.image | relative_url | escape }}"
        width="{{ bird.width | default: 800 }}" height="{{ bird.height | default: 1000 }}"
        alt="{{ bird.alt | default: bird.name | escape }}">
   <figcaption>{{ bird.name | escape }} <i lang="la">{{ bird.scientific | escape }}</i></figcaption>
