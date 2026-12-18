@@ -2,6 +2,7 @@
 title: "Conformal Agent Error Attribution"
 collection: publications
 permalink: /publication/2026-12-agent-error
+bird: brown-creeper
 excerpt: 
 date: 2026-12-07
 authors: 'Naihe Feng, Yi Sui, Shiyi Hou, Ga Wu, <b>Jesse C. Cresswell</b>'

@@ -2,6 +2,7 @@
 title: "Federated Learning and Differential Privacy for Medical Image Analysis"
 collection: publications
 permalink: /publication/2022-02-fl-dp-medical-image-analysis
+bird: green-heron
 excerpt: 
 date: 2022-02-01
 authors: 'Mohammed Adnan, Shivam Kalra, <b>Jesse C. Cresswell</b>, Graham W. Taylor, and Hamid R. Tizhoosh'

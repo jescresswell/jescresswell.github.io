@@ -2,6 +2,7 @@
 title: "Response Quality Assessment for Retrieval-Augmented Generation via Conditional Conformal Factuality"
 collection: publications
 permalink: /publication/2025-07-conformal-rag
+bird: baltimore-oriole
 excerpt: 
 date: 2025-07-13
 authors: 'Naihe Feng, Yi Sui, Shiyi Hou, <b>Jesse C. Cresswell</b>, Ga Wu'

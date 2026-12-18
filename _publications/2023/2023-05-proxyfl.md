@@ -2,6 +2,7 @@
 title: "Decentralized Federated Learning through Proxy Model Sharing"
 collection: publications
 permalink: /publication/2023-05-proxyfl
+bird: chimney-swift
 excerpt: 
 date: 2023-05-22
 authors: '*Shivam Kalra, *Junfeng Wen, <b>*Jesse C. Cresswell</b>, Maksims Volkovs, Hamid R. Tizhoosh'

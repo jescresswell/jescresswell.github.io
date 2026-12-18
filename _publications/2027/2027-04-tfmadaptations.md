@@ -2,6 +2,7 @@
 title: "Differentially Private Adaptations for Tabular Foundation Models"
 collection: publications
 permalink: /publication/2027-04-tfmadaptations
+bird: mallard
 excerpt: 
 date: 2027-04-26
 authors: 'Lorenzo Rossi, Kaif Shaikh, Albin Eiter, Dariush Wahdany, <b>Jesse C. Cresswell</b>, Adam Dziedzic, Franziska Boenisch'

@@ -2,6 +2,7 @@
 title: "Conformal Prediction Sets Can Cause Disparate Impact"
 collection: publications
 permalink: /publication/2025-04-conformal-fairness
+bird: cliff-swallow
 excerpt: 
 date: 2025-04-24
 authors: '<b>Jesse C. Cresswell</b>, Bhargava Kumar, Yi Sui, Mouloud Belbahri'

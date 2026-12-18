@@ -3,6 +3,7 @@ title: "Self-supervised Representation Learning from Random Data Projectors
 "
 collection: publications
 permalink: /publication/2024-05-learning-from-randomness
+bird: northern-house-wren
 excerpt: 
 date: 2024-05-07
 authors: 'Yi Sui, Tongzi Wu, <b>Jesse C. Cresswell</b>, Ga Wu, George Stein, Xiao Shi Huang, Xiaochen Zhang, Maksims Volkovs'

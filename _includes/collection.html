@@ -1,0 +1,28 @@
+{% assign entries = site[page.list] | sort: 'date' | reverse %}
+{% assign years = entries | group_by_exp: 'entry', "entry.date | date: '%Y'" %}
+<div class="filters" role="search" aria-label="Filter {{ page.list }}" hidden>
+  <label class="search">
+    {% include icon.html name="search" %}
+    <input type="search" placeholder="Search {{ page.list }}" aria-label="Search {{ page.list }}">
+  </label>
+  <select aria-label="Filter by year">
+    <option value="">All years</option>
+    {% for year in years %}<option>{{ year.name }}</option>{% endfor %}
+  </select>
+  <span role="status" data-kind="{{ page.list }}"></span>
+</div>
+<p class="empty" hidden>No matches. Try another term or <button type="button" class="action">clear filters</button>.</p>
+{% for year in years %}
+  <section class="year-group" data-year="{{ year.name }}">
+    <h2 id="{{ year.name }}">{{ year.name }}</h2>
+    <div>
+      {% for post in year.items %}
+        {% if page.list == 'publications' %}
+          {% include archive-single-pub.html %}
+        {% else %}
+          {% include archive-single-talk.html %}
+        {% endif %}
+      {% endfor %}
+    </div>
+  </section>
+{% endfor %}

@@ -2,6 +2,7 @@
 title: "LakeQuest: A Three-Domain Benchmark for Grounded Question Answering across Data Lakes"
 collection: publications
 permalink: /publication/2026-10-lakequest
+bird: red-breasted-merganser
 excerpt: 
 date: 2026-10-06
 authors: 'Michael Solodko, Steven Gong, Guangwei Yu, Satya Krishna Gorti, <b>Jesse C. Cresswell</b>, Victor Zhong'

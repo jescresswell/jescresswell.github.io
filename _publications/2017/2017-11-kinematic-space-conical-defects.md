@@ -2,6 +2,7 @@
 title: "Kinematic space for conical defects"
 collection: publications
 permalink: /publication/2017-11-kinematic-space-conical-defects
+bird: blue-grey-gnatcatcher
 excerpt: 
 date: 2017-11-23
 authors: '<b>Jesse C. Cresswell</b>, Amanda W. Peet'

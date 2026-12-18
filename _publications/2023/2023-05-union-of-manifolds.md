@@ -2,6 +2,7 @@
 title: "Verifying the Union of Manifolds Hypothesis for Image Data"
 collection: publications
 permalink: /publication/2023-05-union-of-manifolds
+bird: eastern-kingbird
 excerpt: 
 date: 2023-05-01
 authors: 'Bradley C.A. Brown, Anthony L. Caterini, Brendan Leigh Ross, <b>Jesse C. Cresswell</b>, Gabriel Loaiza-Ganem'

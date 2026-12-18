@@ -2,6 +2,7 @@
 title: "CaloMan: Fast generation of calorimeter showers with density estimation on learned manifolds"
 collection: publications
 permalink: /publication/2022-11-caloman
+bird: ring-billed-gull
 excerpt: 
 date: 2022-11-23
 authors: '<b>Jesse C. Cresswell</b>, Brendan Leigh Ross, Gabriel Loaiza-Ganem, Humberto Reyes-Gonzalez, Marco Letizia, and Anthony L. Caterini'

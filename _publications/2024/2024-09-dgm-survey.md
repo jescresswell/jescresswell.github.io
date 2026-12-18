@@ -2,6 +2,7 @@
 title: "Deep Generative Models through the Lens of the Manifold Hypothesis: A Survey and New Connections"
 collection: publications
 permalink: /publication/2024-09-dgm-survey
+bird: american-crow
 excerpt: 
 date: 2024-09-24
 authors: 'Gabriel Loaiza-Ganem, Brendan Leigh Ross, Rasa Hosseinzadeh, Anthony L. Caterini, <b>Jesse C. Cresswell</b>,'

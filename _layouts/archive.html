@@ -1,24 +1,22 @@
 ---
 layout: default
 ---
-
-{% if page.header.overlay_color or page.header.overlay_image or page.header.image %}
-  {% include page__hero.html %}
-{% endif %}
-
-{% if page.url != "/" and site.breadcrumbs %}
-  {% unless paginator %}
-    {% include breadcrumbs.html %}
-  {% endunless %}
-{% endif %}
-
-<div id="main" role="main">
-  {% include sidebar.html %}
-
-  <div class="archive">
-    {% unless page.header.overlay_color or page.header.overlay_image %}
-      <h1 class="page__title">{{ page.title }}</h1>
-    {% endunless %}
-    {{ content }}
+<main id="main" class="wrap inner-page">
+  <div class="page-heading">
+    <h1>{{ page.title }}</h1>
+    {% if page.list == 'publications' and site.author.googlescholar %}
+      <a class="action" href="{{ site.author.googlescholar | escape }}">{% include icon.html name="scholar" %} Google Scholar {% include icon.html name="external" %}</a>
+    {% endif %}
+    {% if page.url == '/cv/' %}
+      <button class="action" data-print hidden>{% include icon.html name="print" %} Print CV</button>
+    {% endif %}
   </div>
-</div>
+  {% if page.list %}
+    {{ content }}
+    {% include collection.html %}
+  {% elsif page.url == '/cv/' %}
+    <div class="cv">{{ content }}</div>
+  {% else %}
+    <div class="prose">{{ content }}</div>
+  {% endif %}
+</main>

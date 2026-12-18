@@ -2,6 +2,7 @@
 title: "CausalPFN: Amortized Causal Effect Estimation via In-Context Learning"
 collection: publications
 permalink: /publication/2025-12-causalpfn
+bird: northern-yellow-warbler
 excerpt: 
 date: 2025-12-02
 authors: 'Vahid Balazadeh Meresht, Hamidreza Kamkari, Valentin Thomas, Junwei Ma, Bingru Li, <b>Jesse C. Cresswell</b>, Rahul G. Krishnan'

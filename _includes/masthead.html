@@ -1,23 +1,21 @@
-{% include base_path %}
-
-<div class="masthead">
-  <div class="masthead__inner-wrap">
-    <div class="masthead__menu">
-      <nav id="site-nav" class="greedy-nav">
-        <button><div class="navicon"></div></button>
-        <ul class="visible-links">
-          <li class="masthead__menu-item masthead__menu-item--lg"><a href="{{ base_path }}/">{{ site.title }}</a></li>
-          {% for link in site.data.navigation.main %}
-            {% if link.url contains 'http' %}
-              {% assign domain = '' %}
-              {% else %}
-              {% assign domain = base_path %}
-            {% endif %}
-            <li class="masthead__menu-item"><a href="{{ domain }}{{ link.url }}">{{ link.title }}</a></li>
-          {% endfor %}
-        </ul>
-        <ul class="hidden-links hidden"></ul>
-      </nav>
-    </div>
+<header class="masthead">
+  <div class="wrap masthead-inner">
+    <a href="{{ '/' | relative_url }}" class="wordmark">
+      <img alt="" src="{{ '/images/mark.svg' | relative_url }}" width="44" height="40">
+      {{ site.name }}
+    </a>
+    <nav class="primary" aria-label="Main">
+      <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>About</a>
+      {% for item in site.data.navigation.main %}
+        <a href="{{ item.url | relative_url }}"
+          {% if item.url == page.url %}aria-current="page"
+          {% elsif page.collection == 'publications' and item.url == '/publications/' %}aria-current="location"
+          {% elsif page.collection == 'talks' and item.url == '/talks/' %}aria-current="location"{% endif %}>{{ item.title }}</a>
+      {% endfor %}
+    </nav>
+    <button type="button" class="theme-toggle" hidden aria-label="Dark mode" aria-pressed="false">
+      {% include icon.html name="moon" %}
+      {% include icon.html name="sun" %}
+    </button>
   </div>
-</div>
+</header>

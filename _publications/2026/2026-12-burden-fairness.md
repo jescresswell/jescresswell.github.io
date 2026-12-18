@@ -2,6 +2,7 @@
 title: "On the Burden of Achieving Fairness in Conformal Prediction"
 collection: publications
 permalink: /publication/2026-12-burden-fairness
+bird: long-tailed-duck
 excerpt: 
 date: 2026-12-07
 authors: 'Ziang Gao, Pengqi Liu, Archer Yi Yang, Mouloud Belbahri, <b>Jesse C. Cresswell</b>, Masoud Asgharian'

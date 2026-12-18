@@ -2,6 +2,7 @@
 title: "Training Fair Tabular Foundation Models"
 collection: publications
 permalink: /publication/2026-07-fairtfm
+bird: american-goldfinch
 excerpt: 
 date: 2026-07-11
 authors: 'Patrik Kenfack, <b>Jesse C. Cresswell</b>, Anthony L. Caterini, Samira Ebrahimi Kahou, Ulrich Aïvodji'

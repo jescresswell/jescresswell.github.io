@@ -2,6 +2,7 @@
 title: "Tilted Mondrian: Triage and Mitigation of Fine-grained Disparities in Conformal Prediction"
 collection: publications
 permalink: /publication/2026-10-tilted-mondrian
+bird: black-capped-chickadee
 excerpt: 
 date: 2026-10-17
 authors: 'Ziang Gao, Pengqi Liu, Archer Yi Yang, Mouloud Belbahri, <b>Jesse C. Cresswell</b>, Masoud Asgharian'

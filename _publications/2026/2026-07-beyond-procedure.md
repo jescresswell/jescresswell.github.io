@@ -2,6 +2,7 @@
 title: "Beyond Procedure: Substantive Fairness in Conformal Prediction"
 collection: publications
 permalink: /publication/2026-07-beyond-procedure
+bird: mute-swan
 excerpt: 
 date: 2026-07-06
 authors: 'Pengqi Liu, Zijun Yu, Mouloud Belbahri, Arthur Charpentier, Masoud Asgharian, <b>Jesse C. Cresswell</b>'

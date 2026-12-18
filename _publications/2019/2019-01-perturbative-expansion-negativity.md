@@ -2,6 +2,7 @@
 title: "Perturbative expansion of entanglement negativity using patterned matrix calculus"
 collection: publications
 permalink: /publication/2019-01-perturbative-expansion-negativity
+bird: indigo-bunting
 excerpt: 
 date: 2019-01-14
 authors: '<b>Jesse C. Cresswell</b>, Ilan Tzitrin, Aaron Z. Goldberg'

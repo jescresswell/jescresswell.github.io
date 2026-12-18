@@ -2,6 +2,7 @@
 title: "Inconsistencies In Consistency Models: Better ODE Solving Does Not Imply Better Samples"
 collection: publications
 permalink: /publication/2024-12-inconsistencies
+bird: trumpeter-swan
 excerpt: 
 date: 2024-12-14
 authors: 'Noël Vouitsis, Rasa Hosseinzadeh, Brendan Leigh Ross, Valentin Villecroze, Satya Krishna Gorti, <b>Jesse C. Cresswell</b>, Gabriel Loaiza-Ganem'

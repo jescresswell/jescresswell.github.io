@@ -2,6 +2,7 @@
 title: "Quantum Information Approaches to Quantum Gravity"
 collection: publications
 permalink: /publication/2019-09-quantum-information-quantum-gravity
+bird: bay-breasted-warbler
 excerpt: 
 date: 2019-11-01
 authors: '<b>Jesse C. Cresswell</b>'

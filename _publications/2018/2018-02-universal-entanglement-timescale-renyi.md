@@ -2,6 +2,7 @@
 title: "Universal entanglement timescale for Rényi entropies"
 collection: publications
 permalink: /publication/2018-02-universal-entanglement-timescale-renyi
+bird: american-herring-gull
 excerpt: 
 date: 2018-02-12
 authors: '<b>Jesse C. Cresswell</b>'

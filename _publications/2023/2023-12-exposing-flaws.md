@@ -2,6 +2,7 @@
 title: "Exposing flaws of generative model evaluation metrics and their unfair treatment of diffusion models"
 collection: publications
 permalink: /publication/2023-06-exposing-flaws
+bird: great-blue-heron
 excerpt: 
 date: 2023-12-10
 authors: 'George Stein, <b>Jesse C. Cresswell</b>, Rasa Hosseinzadeh, Yi Sui, Brendan Leigh Ross, Valentin Villecroze, Anthony L. Caterini, J. Eric T. Taylor, Gabriel Loaiza-Ganem'

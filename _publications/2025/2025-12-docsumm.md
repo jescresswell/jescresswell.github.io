@@ -2,6 +2,7 @@
 title: "Document Summarization with Conformal Importance Guarantees"
 collection: publications
 permalink: /publication/2025-12-docsumm
+bird: european-starling
 excerpt: 
 date: 2025-12-02
 authors: 'Bruce Kuwahara, Chen-Yuan Lin, Xiao Shi Huang, Kin Kwan Leung, Jullian Arta Yapeter, Ilya Stanevich, Felipe Perez, <b>Jesse C. Cresswell</b>'

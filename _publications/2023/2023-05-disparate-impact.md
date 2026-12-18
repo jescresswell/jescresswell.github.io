@@ -2,6 +2,7 @@
 title: "Disparate Impact in Differential Privacy from Gradient Misalignment"
 collection: publications
 permalink: /publication/2023-05-disparate-impact
+bird: red-tailed-hawk
 excerpt: 
 date: 2023-05-01
 authors: 'Maria S. Esipova, Atiyeh Ashari Ghomi, Yaqiao Luo, <b>Jesse C. Cresswell</b>'
