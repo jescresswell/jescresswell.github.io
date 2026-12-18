@@ -2,6 +2,7 @@
 title: "Holographic relations for OPE blocks in excited states"
 collection: publications
 permalink: /publication/2019-03-holographic-relations-ope-blocks
+bird: great-crested-flycatcher
 excerpt: 
 date: 2019-03-11
 authors: '<b>Jesse C. Cresswell</b>, Ian T. Jardine, and Amanda W. Peet'

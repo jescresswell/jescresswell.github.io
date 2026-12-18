@@ -2,6 +2,7 @@
 title: "Textual Bayes: Quantifying Prompt Uncertainty in LLM-Based Systems"
 collection: publications
 permalink: /publication/2026-04-textbayes
+bird: common-grackle
 excerpt: 
 date: 2026-04-23
 authors: 'Brendan Leigh Ross, Noël Vouitsis, Atiyeh Ashari Ghomi, Rasa Hosseinzadeh, Ji Xin, Zhaoyan Liu, Yi Sui, Shiyi Hou, Kin Kwan Leung, Gabriel Loaiza-Ganem, <b>Jesse C. Cresswell</b>'

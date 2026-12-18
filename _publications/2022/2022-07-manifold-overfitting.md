@@ -2,6 +2,7 @@
 title: "Diagnosing and Fixing Manifold Overfitting in Deep Generative Models"
 collection: publications
 permalink: /publication/2022-07-manifold-overfitting
+bird: northern-rough-winged-swallow
 excerpt: 
 date: 2022-07-11
 authors: 'Gabriel Loaiza-Ganem, Brendan Leigh Ross, <b>Jesse C. Cresswell</b>, Anthony L. Caterini'

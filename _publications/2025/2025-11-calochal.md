@@ -1,6 +1,7 @@
 ---
 title: "CaloChallenge 2022: A community challenge for fast calorimeter simulation"
 permalink: /publication/2025-11-calochal
+bird: eastern-warbling-vireo
 excerpt: 
 date: 2025-11-20
 authors: 'Claudius Krause et al.'

@@ -1,0 +1,16 @@
+{% assign catalogue = site.data.birds %}
+{% assign bird = catalogue.sketches[catalogue.default] %}
+{% if page.bird %}
+  {% assign bird_key = page.bird | strip | downcase %}
+  {% assign choice = catalogue.sketches[bird_key] %}
+  {% if choice.image and choice.name and choice.scientific %}
+    {% assign artwork = site.static_files | where: 'path', choice.image | first %}
+    {% if artwork %}{% assign bird = choice %}{% endif %}
+  {% endif %}
+{% endif %}
+<figure class="bird{% if bird.inset_caption %} bird--inset{% endif %}">
+  <img src="{{ bird.image | relative_url | escape }}"{% if bird.blueprint %} class="blueprint"{% endif %}
+       width="{{ bird.width | default: 800 }}" height="{{ bird.height | default: 1000 }}"
+       alt="{{ bird.alt | default: bird.name | escape }}">
+  <figcaption>{{ bird.name | escape }} <i lang="la">{{ bird.scientific | escape }}</i></figcaption>
+</figure>

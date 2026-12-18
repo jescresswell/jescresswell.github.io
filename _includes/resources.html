@@ -1,0 +1,10 @@
+{% assign fields = 'paperurl,pdf,codeurl,videourl,slidesurl,posterurl,weburl,link' | split: ',' %}
+{% assign labels = 'Paper,PDF,Code,Video,Slides,Poster,Website,Direct link' | split: ',' %}
+{% assign host = site.repository | split: '/' | last | prepend: '://' %}
+{% for field in fields %}
+  {% assign href = include.item[field] | strip %}
+  {% if href != empty %}
+    {% if href contains host %}{% assign href = href | split: host | last | relative_url %}{% endif %}
+    <a href="{{ href | escape_once }}">{{ labels[forloop.index0] }} {% include icon.html name="external" %}</a>
+  {% endif %}
+{% endfor %}

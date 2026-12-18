@@ -2,6 +2,7 @@
 title: "Trustworthy AI Must Account for Interactions"
 collection: publications
 permalink: /publication/2026-12-interactions
+bird: american-robin
 excerpt: 
 date: 2026-12-07
 authors: '<b>Jesse C. Cresswell</b>'

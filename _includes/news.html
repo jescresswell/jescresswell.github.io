@@ -1,0 +1,15 @@
+{% comment %}Keep one Markdown bullet per announcement, with the date before the first " - ".{% endcomment %}
+{% capture news %}{% include news.md %}{% endcapture %}
+{% assign announcements = news | strip | newline_to_br | split: '<br />' %}
+{% assign count = include.limit | default: announcements.size %}
+{% assign host = site.repository | split: '/' | last | prepend: 'https://' %}
+<ul class="news-list">
+  {% for announcement in announcements limit:count %}
+    {% assign item = announcement | strip | remove_first: '- ' %}
+    {% assign stamp = item | split: ' - ' | first %}
+    <li>
+      <span class="news-date">{{ stamp }}</span>
+      <div>{{ item | remove_first: stamp | remove_first: ' - ' | replace: host, site.baseurl | markdownify }}</div>
+    </li>
+  {% endfor %}
+</ul>

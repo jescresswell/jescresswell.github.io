@@ -2,6 +2,7 @@
 title: "Chartographer: Counterfactual Chart Generation for Evaluating Vision-Language Models"
 collection: publications
 permalink: /publication/2026-10-chartographer
+bird: wild-turkey
 excerpt: 
 date: 2026-10-24
 authors: 'Yifan Jiang, Dae Yon Hwang, <b>Jesse C. Cresswell</b>, Freda Shi'

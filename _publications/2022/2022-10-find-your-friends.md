@@ -2,6 +2,7 @@
 title: "Find Your Friends: Personalized Federated Learning with the Right Collaborators"
 collection: publications
 permalink: /publication/2022-10-find-your-friends
+bird: house-finch
 excerpt: 
 date: 2022-10-12
 authors: 'Yi Sui, Junfeng Wen, Yenson Lau, Brendan Leigh Ross, and <b>Jesse C. Cresswell</b>'

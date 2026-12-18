@@ -2,6 +2,7 @@
 title: "MaskSQL: Safeguarding Privacy for LLM-Based Text-to-SQL"
 collection: publications
 permalink: /publication/2027-07-masksql
+bird: cardinal
 excerpt: 
 date: 2027-07-19
 authors: 'Sepideh Abedini, Masoumeh Shafieinejad, David B. Emerson, <b>Jesse C. Cresswell</b>, Shubhankar Mohapatra, Xi He'

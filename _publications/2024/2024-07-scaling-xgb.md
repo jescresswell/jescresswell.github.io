@@ -2,6 +2,7 @@
 title: "Scaling Up Diffusion and Flow-based XGBoost Models"
 collection: publications
 permalink: /publication/2024-07-scaling-xgb
+bird: ovenbird
 excerpt: 
 date: 2024-07-26
 authors: '<b>Jesse C. Cresswell</b>, Taewoo Kim'

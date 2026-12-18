@@ -2,6 +2,7 @@
 title: "Conformal Prediction Sets Improve Human Decision Making"
 collection: publications
 permalink: /publication/2024-07-hitl-conformal
+bird: chestnut-sided-warbler
 excerpt: 
 date: 2024-07-21
 authors: '<b>Jesse C. Cresswell</b>, Yi Sui, Bhargava Kumar, Noël Vouitsis'

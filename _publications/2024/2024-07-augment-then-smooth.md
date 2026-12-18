@@ -2,6 +2,7 @@
 title: "Augment then Smooth: Reconciling Differential Privacy with Certified Robustness"
 collection: publications
 permalink: /publication/2024-07-augment-then-smooth
+bird: peregrine-falcon
 excerpt: 
 date: 2024-07-16
 authors: 'Jiapeng Wu, Atiyeh Ashari Ghomi, David Glukhov, <b>Jesse C. Cresswell</b>, Franziska Boenisch, Nicholas Papernot'

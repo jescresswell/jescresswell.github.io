@@ -1,16 +1,10 @@
-{% include base_path %}
-
 {% if page.previous or page.next %}
-  <nav class="pagination">
+  <nav class="pagination" aria-label="Other {{ page.collection }}">
     {% if page.previous %}
-      <a href="{{ base_path }}{{ page.previous.url }}" class="pagination--pager" title="{{ page.previous.title | markdownify | strip_html }}">{{ site.data.ui-text[site.locale].pagination_previous | default: "Previous" }}</a>
-    {% else %}
-      <a href="#" class="pagination--pager disabled">{{ site.data.ui-text[site.locale].pagination_previous | default: "Previous" }}</a>
+      <a class="action back" href="{{ page.previous.url | relative_url }}" title="{{ page.previous.title | escape_once }}">{% include icon.html name="arrow" %} Previous</a>
     {% endif %}
     {% if page.next %}
-      <a href="{{ base_path }}{{ page.next.url }}" class="pagination--pager" title="{{ page.next.title | markdownify | strip_html }}">{{ site.data.ui-text[site.locale].pagination_next | default: "Next" }}</a>
-    {% else %}
-      <a href="#" class="pagination--pager disabled">{{ site.data.ui-text[site.locale].pagination_next | default: "Next" }}</a>
+      <a class="action next" href="{{ page.next.url | relative_url }}" title="{{ page.next.title | escape_once }}">Next {% include icon.html name="arrow" %}</a>
     {% endif %}
   </nav>
 {% endif %}

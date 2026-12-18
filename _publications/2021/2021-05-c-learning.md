@@ -2,6 +2,7 @@
 title: "C-Learning: Horizon-Aware Cumulative Accessibility Estimation"
 collection: publications
 permalink: /publication/2021-05-c-learning
+bird: bufflehead
 excerpt: 
 date: 2021-05-01
 authors: 'Panteha Naderian, Gabriel Loaiza-Ganem, Harry J. Braviner, Anthony L. Caterini, <b>Jesse C. Cresswell</b>, Tong Li, Animesh Garg'

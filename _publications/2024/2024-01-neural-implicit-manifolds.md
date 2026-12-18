@@ -2,6 +2,7 @@
 title: "Neural Implicit Manifold Learning for Topology-Aware Density Estimation"
 collection: publications
 permalink: /publication/2024-01-neural-implicit-manifolds
+bird: eastern-phoebe
 excerpt: 
 date: 2024-01-05
 authors: 'Brendan Leigh Ross, Gabriel Loaiza-Ganem, Anthony L. Caterini, <b>Jesse C. Cresswell</b>'

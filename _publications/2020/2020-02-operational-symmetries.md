@@ -2,6 +2,7 @@
 title: "Operational symmetries of entangled states"
 collection: publications
 permalink: /publication/2020-02-operational-symmetries
+bird: turkey-vulture
 excerpt: 
 date: 2020-02-01
 authors: '*Ilan Tzitrin, *Aaron Z. Goldberg, and <b>*Jesse C. Cresswell</b>'

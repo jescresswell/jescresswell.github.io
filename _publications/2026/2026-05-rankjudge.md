@@ -2,6 +2,7 @@
 title: "RankJudge: A Multi-Turn LLM-as-a-Judge Synthetic Benchmark Generator"
 collection: publications
 permalink: /publication/2026-05-rankjudge
+bird: brown-headed-cowbird
 excerpt: 
 date: 2026-05-20
 authors: 'Zhenwei Tang, Zhaoyan Liu, Rasa Hosseinzadeh, Tongzi Wu, Keyvan Golestan, <b>Jesse C. Cresswell</b>'

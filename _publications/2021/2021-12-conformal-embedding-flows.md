@@ -2,6 +2,7 @@
 title: "Tractable Density Estimation on Learned Manifolds with Conformal Embedding Flows"
 collection: publications
 permalink: /publication/2021-12-conformal-embedding-flows
+bird: red-bellied-woodpecker
 excerpt: 
 date: 2021-12-07
 authors: 'Brendan Leigh Ross, <b>Jesse C. Cresswell</b>'

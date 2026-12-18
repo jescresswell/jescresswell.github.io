@@ -2,6 +2,7 @@
 title: "Data-Efficient Multimodal Fusion on a Single GPU"
 collection: publications
 permalink: /publication/2024-06-multimodal-fusion
+bird: tree-swallow
 excerpt: 
 date: 2024-06-17
 authors: 'Noël Vouitsis, Zhaoyan Liu, Satya Krishna Gorti, Valentin Villecroze, <b>Jesse C. Cresswell</b>, Guangwei Yu, Gabriel Loaiza-Ganem, Maksims Volkovs'

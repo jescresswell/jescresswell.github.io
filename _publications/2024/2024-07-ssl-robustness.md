@@ -2,6 +2,7 @@
 title: "Benchmarking Robust Self-Supervised Learning Across Diverse Downstream Tasks"
 collection: publications
 permalink: /publication/2024-07-ssl-robustness
+bird: common-raven
 excerpt: 
 date: 2024-07-26
 authors: 'Antoni Kowalczuk, Jan Dubiński, Atiyeh Ashari Ghomi, Yi Sui, George Stein, Jiapeng Wu, <b>Jesse C. Cresswell</b>, Franziska Boenisch, Adam Dziedzic'

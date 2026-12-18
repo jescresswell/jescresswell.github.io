@@ -1,0 +1,42 @@
+{% if page.collection == 'publications' %}
+  {% assign index_url = '/publications/' %}
+{% else %}
+  {% assign index_url = '/talks/' %}
+{% endif %}
+<main id="main" class="wrap inner-page detail{% if page.collection == 'publications' %} publication{% endif %}">
+  <a class="action back" href="{{ index_url | relative_url }}">{% include icon.html name="arrow" %} All {{ page.collection }}</a>
+  <article>
+    {% if page.collection == 'publications' %}
+      {% include publication-bird.html %}
+    {% endif %}
+    <h1>{{ page.title | escape_once }}</h1>
+    <div class="detail-body">
+      {% if page.authors %}<p class="authors">{{ page.authors }}</p>{% endif %}
+      {% if page.note %}<p class="note">{{ page.note }}</p>{% endif %}
+      <p class="metadata">
+        {% if page.collection == 'talks' %}
+          <time datetime="{{ page.date | date: '%F' }}">{{ page.date | date: "%B %-d, %Y" }}</time> · {{ page.type }}<br>
+          {{ page.venue }} · {{ page.location }}
+        {% else %}
+          {% assign year = page.date | date: '%Y' %}
+          {{ page.venue }}{% unless page.venue contains year %} · {{ year }}{% endunless %}
+        {% endif %}
+      </p>
+      <div class="resources">{% include resources.html item=page %}</div>
+      {% assign body = content | strip %}
+      {% if body != empty %}
+        <section class="prose">
+          {% if page.collection == 'publications' %}<h2>Abstract</h2>{% endif %}
+          {{ content }}
+        </section>
+      {% endif %}
+      {% if page.citation %}
+        <section class="citation">
+          <h2>Recommended citation</h2>
+          <p>{{ page.citation }}</p>
+        </section>
+      {% endif %}
+    </div>
+  </article>
+  {% include post_pagination.html %}
+</main>

@@ -2,6 +2,7 @@
 title: "Denoising Deep Generative Models"
 collection: publications
 permalink: /publication/2022-12-denoising-deep-generative-models
+bird: golden-crowned-kinglet
 excerpt: 
 date: 2022-11-30
 authors: 'Gabriel Loaiza-Ganem, Brendan Leigh Ross, Luhuan Wu, John P. Cunningham, <b>Jesse C. Cresswell</b>, and Anthony L. Caterini'

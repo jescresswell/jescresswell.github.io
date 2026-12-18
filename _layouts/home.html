@@ -1,0 +1,46 @@
+---
+layout: default
+---
+<main id="main">
+  <div class="panorama">
+    <picture>
+      <source media="(min-width: 1041px)" srcset="{{ '/images/toronto-wide.webp' | relative_url }}">
+      <img src="{{ '/images/toronto.webp' | relative_url }}" fetchpriority="high"
+           width="2172" height="724" alt="Illustration of the Toronto waterfront with a mathematical surface tracing the skyline">
+    </picture>
+  </div>
+  <div class="wrap">
+    <section class="intro" aria-labelledby="research-focus">
+      <figure>
+        <img class="portrait" src="{{ site.author.avatar | prepend: '/images/' | relative_url }}"
+             width="178" height="178" alt="{{ site.author.name }}">
+        <figcaption>{% include icon.html name="pin" %} {{ site.author.location }}</figcaption>
+      </figure>
+      <div class="bio">
+        <h1 id="research-focus">{{ page.title }}</h1>
+        {{ content }}
+        {% include author-profile.html %}
+      </div>
+    </section>
+
+    <div class="highlights">
+      <section>
+        <div class="section-header">
+          <h2>News</h2>
+          <a class="action" href="{{ '/news/' | relative_url }}">All news {% include icon.html name="arrow" %}</a>
+        </div>
+        {% include news.html limit=6 %}
+      </section>
+      <section>
+        <div class="section-header">
+          <h2>Recent publications</h2>
+          <a class="action" href="{{ '/publications/' | relative_url }}">All publications {% include icon.html name="arrow" %}</a>
+        </div>
+        {% assign papers = site.publications | sort: "date" | reverse %}
+        {% for post in papers limit:4 %}
+          {% include archive-single-pub.html %}
+        {% endfor %}
+      </section>
+    </div>
+  </div>
+</main>
