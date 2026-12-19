@@ -1,0 +1,7 @@
+<figure>
+  <img src="{{ include.bird.image | relative_url | escape }}"
+       width="{{ include.bird.width | default: 800 }}" height="{{ include.bird.height | default: 1000 }}"
+       {% if include.lazy %}loading="lazy"{% endif %}
+       alt="{{ include.bird.alt | default: include.bird.name | escape }}">
+  <figcaption>{{ include.bird.name | escape }} <i lang="la">{{ include.bird.scientific | escape }}</i></figcaption>
+</figure>

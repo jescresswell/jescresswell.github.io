@@ -8,9 +8,7 @@
     {% if artwork %}{% assign bird = choice %}{% endif %}
   {% endif %}
 {% endif %}
-<figure class="bird{% if bird.inset_caption %} bird--inset{% endif %}">
-  <img src="{{ bird.image | relative_url | escape }}"
-       width="{{ bird.width | default: 800 }}" height="{{ bird.height | default: 1000 }}"
-       alt="{{ bird.alt | default: bird.name | escape }}">
-  <figcaption>{{ bird.name | escape }} <i lang="la">{{ bird.scientific | escape }}</i></figcaption>
-</figure>
+<a class="bird{% if bird.inset_caption %} bird--inset{% endif %}" href="{{ '/gallery/' | relative_url }}"
+   title="View bird gallery" aria-label="View bird gallery ({{ bird.name | escape }})">
+  {% include bird-figure.html bird=bird %}
+</a>

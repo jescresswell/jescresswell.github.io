@@ -1,0 +1,39 @@
+---
+layout: default
+title: Bird gallery
+permalink: /gallery/
+excerpt: A collection of bird drawings from my publication pages, with common and scientific names.
+---
+<main id="main" class="wrap inner-page gallery">
+  <header class="section-header">
+    <div>
+      <h1>{{ page.title }}</h1>
+      <p>These drawings are AI-generated. I checked each one for anatomical realism.</p>
+    </div>
+    <div class="gallery-search" hidden>
+      <label class="search">
+        {% include icon.html name="search" %}
+        <input type="search" aria-label="Search birds by common or scientific name" placeholder="Search birds">
+      </label>
+      <span role="status">{{ site.data.birds.sketches | size }} birds</span>
+    </div>
+  </header>
+  <ul class="gallery-grid">
+    {% for entry in site.data.birds.sketches %}
+      {% assign bird = entry[1] %}
+      <li>
+        <a href="{{ bird.image | relative_url | escape }}">
+          {% include bird-figure.html bird=bird lazy=true %}
+        </a>
+      </li>
+    {% endfor %}
+  </ul>
+  <p class="gallery-empty" hidden>No birds found. <button type="button" class="action">Clear search</button></p>
+  <dialog class="bird-viewer" aria-label="Enlarged bird drawing">
+    <button type="button" class="viewer-close" aria-label="Close" autofocus>{% include icon.html name="close" %}</button>
+    <div class="viewer-art" aria-live="polite"></div>
+    <button type="button" class="viewer-prev" aria-label="Previous bird">{% include icon.html name="arrow" %}</button>
+    <button type="button" class="viewer-next" aria-label="Next bird">{% include icon.html name="arrow" %}</button>
+  </dialog>
+</main>
+<script defer src="{{ '/assets/js/gallery.js' | relative_url }}"></script>
