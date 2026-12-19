@@ -1,5 +1,7 @@
 # Set `bird: cardinal` in a paper's front matter, or omit it for the default.
 # To add a sketch, put it in images/birds/ and copy an entry below with a new key.
+# Set region to the sighting continent, using Canada for North America.
+# The Life List shows populated regions in the order they first appear here.
 # Use northern-cardinal-grapevine.webp as the style reference. Keep the loose
 # pencil contours, faint blue construction lines and open, transparent interiors.
 # Reserve solid colour for small field marks. Vary the pose and habitat by species.
@@ -9,6 +11,7 @@ default: blue-jay
 sketches:
   blue-jay:
     name: Blue Jay
+    region: Canada
     scientific: Cyanocitta cristata
     image: /images/birds/blue-jay-study.webp
     alt: Blue pencil outline of a blue jay perched on a branch with an orange maple leaf
@@ -16,24 +19,28 @@ sketches:
 
   cardinal:
     name: Northern Cardinal
+    region: Canada
     scientific: Cardinalis cardinalis
     image: /images/birds/northern-cardinal-grapevine.webp
     alt: Red pencil sketch of a male Northern Cardinal reaching for a cluster of wild grapes
 
   song-sparrow:
     name: Song Sparrow
+    region: Canada
     scientific: Melospiza melodia
     image: /images/birds/song-sparrow.webp
     alt: A streaked Song Sparrow singing from a slender stem among meadow grasses
 
   black-capped-chickadee:
     name: Black-capped Chickadee
+    region: Canada
     scientific: Poecile atricapillus
     image: /images/birds/black-capped-chickadee.webp
     alt: A Black-capped Chickadee hanging upside down from a spruce twig to reach a cone
 
   mallard:
     name: Mallard
+    region: Canada
     scientific: Anas platyrhynchos
     image: /images/birds/mallard.webp
     height: 800
@@ -41,6 +48,7 @@ sketches:
 
   long-tailed-duck:
     name: Long-tailed Duck
+    region: Canada
     scientific: Clangula hyemalis
     image: /images/birds/long-tailed-duck.webp
     height: 640
@@ -48,12 +56,14 @@ sketches:
 
   downy-woodpecker:
     name: Downy Woodpecker
+    region: Canada
     scientific: Dryobates pubescens
     image: /images/birds/downy-woodpecker.webp
     alt: A male Downy Woodpecker bracing its tail against a birch trunk as it probes the bark
 
   wild-turkey:
     name: Wild Turkey
+    region: Canada
     scientific: Meleagris gallopavo
     image: /images/birds/wild-turkey.webp
     height: 800
@@ -61,6 +71,7 @@ sketches:
 
   red-breasted-merganser:
     name: Red-breasted Merganser
+    region: Canada
     scientific: Mergus serrator
     image: /images/birds/red-breasted-merganser-flight.webp
     height: 640
@@ -68,18 +79,21 @@ sketches:
 
   american-robin:
     name: American Robin
+    region: Canada
     scientific: Turdus migratorius
     image: /images/birds/american-robin.webp
     alt: An American Robin standing in short grass with an earthworm dangling from its yellow bill
 
   brown-creeper:
     name: Brown Creeper
+    region: Canada
     scientific: Certhia americana
     image: /images/birds/brown-creeper.webp
     alt: A Brown Creeper climbing a tree and probing a crack in the bark with its curved bill
 
   pileated-woodpecker:
     name: Pileated Woodpecker
+    region: Canada
     scientific: Dryocopus pileatus
     image: /images/birds/pileated-woodpecker.webp
     height: 800
@@ -87,12 +101,14 @@ sketches:
 
   eastern-bluebird:
     name: Eastern Bluebird
+    region: Canada
     scientific: Sialia sialis
     image: /images/birds/eastern-bluebird.webp
     alt: A blue and rust-coloured male Eastern Bluebird looking down from a weathered fence post
 
   red-necked-grebe:
     name: Red-necked Grebe
+    region: Canada
     scientific: Podiceps grisegena
     image: /images/birds/red-necked-grebe.webp
     height: 640
@@ -100,12 +116,14 @@ sketches:
 
   red-winged-blackbird:
     name: Red-winged Blackbird
+    region: Canada
     scientific: Agelaius phoeniceus
     image: /images/birds/red-winged-blackbird.webp
     alt: A male Red-winged Blackbird singing on a cattail with wings spread to show its red and yellow shoulders
 
   house-sparrow:
     name: House Sparrow
+    region: Canada
     scientific: Passer domesticus
     image: /images/birds/house-sparrow.webp
     height: 800
@@ -113,18 +131,21 @@ sketches:
 
   american-goldfinch:
     name: American Goldfinch
+    region: Canada
     scientific: Spinus tristis
     image: /images/birds/american-goldfinch.webp
     alt: A yellow and black male American Goldfinch leaning down to pull a seed from a thistle
 
   mourning-dove:
     name: Mourning Dove
+    region: Canada
     scientific: Zenaida macroura
     image: /images/birds/mourning-dove.webp
     alt: A Mourning Dove perched on a wire, its long pointed tail extending below its spotted wing
 
   mute-swan:
     name: Mute Swan
+    region: Canada
     scientific: Cygnus olor
     image: /images/birds/mute-swan.webp
     height: 800
@@ -132,6 +153,7 @@ sketches:
 
   killdeer:
     name: Killdeer
+    region: Canada
     scientific: Charadrius vociferus
     image: /images/birds/killdeer.webp
     height: 800
@@ -139,6 +161,7 @@ sketches:
 
   brown-headed-cowbird:
     name: Brown-headed Cowbird
+    region: Canada
     scientific: Molothrus ater
     image: /images/birds/brown-headed-cowbird.webp
     height: 800
@@ -146,6 +169,7 @@ sketches:
 
   common-grackle:
     name: Common Grackle
+    region: Canada
     scientific: Quiscalus quiscula
     image: /images/birds/common-grackle.webp
     height: 640
@@ -153,6 +177,7 @@ sketches:
 
   canada-goose:
     name: Canada Goose
+    region: Canada
     scientific: Branta canadensis
     image: /images/birds/canada-goose.webp
     height: 640
@@ -160,6 +185,7 @@ sketches:
 
   dark-eyed-junco:
     name: Dark-eyed Junco
+    region: Canada
     scientific: Junco hyemalis
     image: /images/birds/dark-eyed-junco.webp
     height: 800
@@ -167,6 +193,7 @@ sketches:
 
   european-starling:
     name: European Starling
+    region: Canada
     scientific: Sturnus vulgaris
     image: /images/birds/european-starling.webp
     height: 800
@@ -174,24 +201,28 @@ sketches:
 
   northern-yellow-warbler:
     name: Northern Yellow Warbler
+    region: Canada
     scientific: Setophaga aestiva
     image: /images/birds/northern-yellow-warbler.webp
     alt: A male Northern Yellow Warbler with chestnut breast streaks singing from a willow shoot
 
   eastern-warbling-vireo:
     name: Eastern Warbling Vireo
+    region: Canada
     scientific: Vireo gilvus
     image: /images/birds/eastern-warbling-vireo.webp
     alt: An Eastern Warbling Vireo reaching toward a tiny green caterpillar under a leaf
 
   baltimore-oriole:
     name: Baltimore Oriole
+    region: Canada
     scientific: Icterus galbula
     image: /images/birds/baltimore-oriole.webp
     alt: A male Baltimore Oriole hanging upside down to sip nectar from a crabapple blossom
 
   grey-catbird:
     name: Grey Catbird
+    region: Canada
     scientific: Dumetella carolinensis
     image: /images/birds/grey-catbird.webp
     height: 800
@@ -199,18 +230,21 @@ sketches:
 
   common-tern:
     name: Common Tern
+    region: Canada
     scientific: Sterna hirundo
     image: /images/birds/common-tern.webp
     alt: A Common Tern diving headfirst toward a minnow just below the surface of the lake
 
   cliff-swallow:
     name: Cliff Swallow
+    region: Canada
     scientific: Petrochelidon pyrrhonota
     image: /images/birds/cliff-swallow.webp
     alt: A Cliff Swallow carrying a pellet of mud to its nest under a bridge
 
   double-crested-cormorant:
     name: Double-crested Cormorant
+    region: Canada
     scientific: Nannopterum auritum
     image: /images/birds/double-crested-cormorant.webp
     height: 400
@@ -218,6 +252,7 @@ sketches:
 
   trumpeter-swan:
     name: Trumpeter Swan
+    region: Canada
     scientific: Cygnus buccinator
     image: /images/birds/trumpeter-swan.webp
     height: 640
@@ -225,12 +260,14 @@ sketches:
 
   red-eyed-vireo:
     name: Red-eyed Vireo
+    region: Canada
     scientific: Vireo olivaceus
     image: /images/birds/red-eyed-vireo.webp
     alt: A Red-eyed Vireo weaving a strip of bark into a cup nest suspended from a forked twig
 
   chipping-sparrow:
     name: Chipping Sparrow
+    region: Canada
     scientific: Spizella passerina
     image: /images/birds/chipping-sparrow.webp
     height: 800
@@ -238,6 +275,7 @@ sketches:
 
   american-crow:
     name: American Crow
+    region: Canada
     scientific: Corvus brachyrhynchos
     image: /images/birds/american-crow.webp
     height: 640
@@ -245,12 +283,14 @@ sketches:
 
   common-raven:
     name: Common Raven
+    region: Canada
     scientific: Corvus corax
     image: /images/birds/common-raven.webp
     alt: A Common Raven with a heavy curved bill and shaggy throat perched on a ledge dotted with lichen
 
   ovenbird:
     name: Ovenbird
+    region: Canada
     scientific: Seiurus aurocapilla
     image: /images/birds/ovenbird.webp
     height: 800
@@ -258,12 +298,14 @@ sketches:
 
   ruby-throated-hummingbird:
     name: Ruby-throated Hummingbird
+    region: Canada
     scientific: Archilochus colubris
     image: /images/birds/ruby-throated-hummingbird.webp
     alt: A male Ruby-throated Hummingbird hovering at a drooping red columbine flower
 
   chestnut-sided-warbler:
     name: Chestnut-sided Warbler
+    region: Canada
     scientific: Setophaga pensylvanica
     image: /images/birds/chestnut-sided-warbler.webp
     height: 640
@@ -271,18 +313,21 @@ sketches:
 
   peregrine-falcon:
     name: Peregrine Falcon
+    region: Canada
     scientific: Falco peregrinus
     image: /images/birds/peregrine-falcon.webp
     alt: A Peregrine Falcon leaning over the edge of a stone ledge high above city rooftops
 
   tree-swallow:
     name: Tree Swallow
+    region: Canada
     scientific: Tachycineta bicolor
     image: /images/birds/tree-swallow.webp
     alt: A blue-green Tree Swallow holding a small feather on the roof of a wooden nest box
 
   northern-house-wren:
     name: Northern House Wren
+    region: Canada
     scientific: Troglodytes aedon
     image: /images/birds/northern-house-wren.webp
     height: 800
@@ -290,18 +335,21 @@ sketches:
 
   eastern-phoebe:
     name: Eastern Phoebe
+    region: Canada
     scientific: Sayornis phoebe
     image: /images/birds/eastern-phoebe-wire.webp
     alt: An Eastern Phoebe perched almost head-on with its bill closed, dark wings framing a pale breast and a gently notched tail hanging below the wire
 
   great-blue-heron:
     name: Great Blue Heron
+    region: Canada
     scientific: Ardea herodias
     image: /images/birds/great-blue-heron.webp
     alt: A Great Blue Heron lifting one foot as it watches a minnow in shallow water beside a cattail
 
   chimney-swift:
     name: Chimney Swift
+    region: Canada
     scientific: Chaetura pelagica
     image: /images/birds/chimney-swift.webp
     height: 640
@@ -309,6 +357,7 @@ sketches:
 
   eastern-kingbird:
     name: Eastern Kingbird
+    region: Canada
     scientific: Tyrannus tyrannus
     image: /images/birds/eastern-kingbird.webp
     height: 800
@@ -316,6 +365,7 @@ sketches:
 
   red-tailed-hawk:
     name: Red-tailed Hawk
+    region: Canada
     scientific: Buteo jamaicensis
     image: /images/birds/red-tailed-hawk.webp
     height: 640
@@ -323,6 +373,7 @@ sketches:
 
   golden-crowned-kinglet:
     name: Golden-crowned Kinglet
+    region: Canada
     scientific: Regulus satrapa
     image: /images/birds/golden-crowned-kinglet.webp
     height: 800
@@ -330,6 +381,7 @@ sketches:
 
   ring-billed-gull:
     name: Ring-billed Gull
+    region: Canada
     scientific: Larus delawarensis
     image: /images/birds/ring-billed-gull.webp
     height: 800
@@ -337,18 +389,21 @@ sketches:
 
   house-finch:
     name: House Finch
+    region: Canada
     scientific: Haemorhous mexicanus
     image: /images/birds/house-finch.webp
     alt: A male House Finch with a rosy throat holding a sunflower seed in its bill on the edge of a feeder
 
   northern-rough-winged-swallow:
     name: Northern Rough-winged Swallow
+    region: Canada
     scientific: Stelgidopteryx serripennis
     image: /images/birds/northern-rough-winged-swallow.webp
     alt: A Northern Rough-winged Swallow seen from behind on a rock, head turned to the right and folded wingtips overlapping above its gently curved tail
 
   green-heron:
     name: Green Heron
+    region: Canada
     scientific: Butorides virescens
     image: /images/birds/green-heron.webp
     height: 800
@@ -356,12 +411,14 @@ sketches:
 
   red-bellied-woodpecker:
     name: Red-bellied Woodpecker
+    region: Canada
     scientific: Melanerpes carolinus
     image: /images/birds/red-bellied-woodpecker.webp
     alt: A Red-bellied Woodpecker gripping an oak trunk with its bill angled up and its barred wing folded against its side
 
   bufflehead:
     name: Bufflehead
+    region: Canada
     scientific: Bucephala albeola
     image: /images/birds/bufflehead.webp
     height: 640
@@ -369,6 +426,7 @@ sketches:
 
   turkey-vulture:
     name: Turkey Vulture
+    region: Canada
     scientific: Cathartes aura
     image: /images/birds/turkey-vulture.webp
     height: 800
@@ -376,6 +434,7 @@ sketches:
 
   bay-breasted-warbler:
     name: Bay-breasted Warbler
+    region: Canada
     scientific: Setophaga castanea
     image: /images/birds/bay-breasted-warbler.webp
     height: 800
@@ -383,18 +442,21 @@ sketches:
 
   great-crested-flycatcher:
     name: Great Crested Flycatcher
+    region: Canada
     scientific: Myiarchus crinitus
     image: /images/birds/great-crested-flycatcher.webp
     alt: A slender Great Crested Flycatcher perched upright with a lemon-yellow belly and a long rust-coloured tail
 
   indigo-bunting:
     name: Indigo Bunting
+    region: Canada
     scientific: Passerina cyanea
     image: /images/birds/indigo-bunting.webp
     alt: A male Indigo Bunting lifting its head to sing from a bending goldenrod stalk
 
   american-herring-gull:
     name: American Herring Gull
+    region: Canada
     scientific: Larus smithsonianus
     image: /images/birds/american-herring-gull.webp
     height: 800
@@ -402,6 +464,7 @@ sketches:
 
   blue-grey-gnatcatcher:
     name: Blue-grey Gnatcatcher
+    region: Canada
     scientific: Polioptila caerulea
     image: /images/birds/blue-grey-gnatcatcher.webp
     height: 800
@@ -409,6 +472,7 @@ sketches:
 
   great-egret:
     name: Great Egret
+    region: Canada
     scientific: Ardea alba
     image: /images/birds/great-egret.webp
     height: 800
@@ -416,12 +480,14 @@ sketches:
 
   eastern-wood-pewee:
     name: Eastern Wood-Pewee
+    region: Canada
     scientific: Contopus virens
     image: /images/birds/eastern-wood-pewee.webp
     alt: An Eastern Wood-Pewee singing from a twig with a tuft of lichen at its tip
 
   bald-eagle:
     name: Bald Eagle
+    region: Canada
     scientific: Haliaeetus leucocephalus
     image: /images/birds/bald-eagle.webp
     height: 800
@@ -429,6 +495,7 @@ sketches:
 
   white-throated-sparrow:
     name: White-throated Sparrow
+    region: Canada
     scientific: Zonotrichia albicollis
     image: /images/birds/white-throated-sparrow.webp
     height: 800
@@ -436,12 +503,14 @@ sketches:
 
   hairy-woodpecker:
     name: Hairy Woodpecker
+    region: Canada
     scientific: Leuconotopicus villosus
     image: /images/birds/hairy-woodpecker.webp
     alt: A male Hairy Woodpecker probing tree bark with its long bill, showing the white stripe down its back
 
   rock-pigeon:
     name: Rock Pigeon
+    region: Canada
     scientific: Columba livia
     image: /images/birds/rock-pigeon.webp
     height: 800
@@ -449,6 +518,7 @@ sketches:
 
   common-loon:
     name: Common Loon
+    region: Canada
     scientific: Gavia immer
     image: /images/birds/common-loon.webp
     height: 800
@@ -456,12 +526,14 @@ sketches:
 
   belted-kingfisher:
     name: Belted Kingfisher
+    region: Canada
     scientific: Megaceryle alcyon
     image: /images/birds/belted-kingfisher.webp
     alt: A female Belted Kingfisher with blue and chestnut breast bands looking down from a broken branch
 
   osprey:
     name: Osprey
+    region: Canada
     scientific: Pandion haliaetus
     image: /images/birds/osprey.webp
     height: 800
@@ -469,12 +541,14 @@ sketches:
 
   cedar-waxwing:
     name: Cedar Waxwing
+    region: Canada
     scientific: Bombycilla cedrorum
     image: /images/birds/cedar-waxwing.webp
     alt: A Cedar Waxwing tipping its head back with a red winterberry in its bill
 
   northern-flicker:
     name: Northern Flicker
+    region: Canada
     scientific: Colaptes auratus
     image: /images/birds/northern-flicker.webp
     height: 800
@@ -482,6 +556,7 @@ sketches:
 
   ring-necked-pheasant:
     name: Ring-necked Pheasant
+    region: Canada
     scientific: Phasianus colchicus
     image: /images/birds/ring-necked-pheasant.webp
     height: 800
@@ -489,6 +564,7 @@ sketches:
 
   yellow-rumped-warbler:
     name: Yellow-rumped Warbler
+    region: Canada
     scientific: Setophaga coronata
     image: /images/birds/yellow-rumped-warbler.webp
     height: 800
@@ -496,12 +572,14 @@ sketches:
 
   california-quail:
     name: California Quail
+    region: Canada
     scientific: Callipepla californica
     image: /images/birds/california-quail.webp
     alt: A male California Quail with a forward-drooping plume standing on a lichen-covered rock
 
   black-billed-magpie:
     name: Black-billed Magpie
+    region: Canada
     scientific: Pica hudsonia
     image: /images/birds/black-billed-magpie.webp
     height: 800
@@ -509,30 +587,35 @@ sketches:
 
   white-crowned-sparrow:
     name: White-crowned Sparrow
+    region: Canada
     scientific: Zonotrichia leucophrys
     image: /images/birds/white-crowned-sparrow.webp
     alt: A White-crowned Sparrow singing from a forked twig, showing its striped crown and pink bill
 
   red-breasted-nuthatch:
     name: Red-breasted Nuthatch
+    region: Canada
     scientific: Sitta canadensis
     image: /images/birds/red-breasted-nuthatch.webp
     alt: A Red-breasted Nuthatch climbing headfirst down a pine trunk beside a patch of lichen
 
   western-kingbird:
     name: Western Kingbird
+    region: Canada
     scientific: Tyrannus verticalis
     image: /images/birds/western-kingbird.webp
     alt: A Western Kingbird perched on a wire with a lemon-yellow belly and white edges along its dark tail
 
   stellers-jay:
     name: Steller’s Jay
+    region: Canada
     scientific: Cyanocitta stelleri
     image: /images/birds/stellers-jay.webp
     alt: A Steller’s Jay looking over its shoulder on a fir branch, with a dark crest and a long barred blue tail
 
   spotted-towhee:
     name: Spotted Towhee
+    region: Canada
     scientific: Pipilo maculatus
     image: /images/birds/spotted-towhee.webp
     height: 800
@@ -540,6 +623,7 @@ sketches:
 
   pacific-wren:
     name: Pacific Wren
+    region: Canada
     scientific: Troglodytes pacificus
     image: /images/birds/pacific-wren.webp
     height: 800
@@ -547,6 +631,7 @@ sketches:
 
   glaucous-winged-gull:
     name: Glaucous-winged Gull
+    region: Canada
     scientific: Larus glaucescens
     image: /images/birds/glaucous-winged-gull.webp
     height: 800
@@ -554,18 +639,21 @@ sketches:
 
   willow-flycatcher:
     name: Willow Flycatcher
+    region: Canada
     scientific: Empidonax traillii
     image: /images/birds/willow-flycatcher.webp
     alt: A Willow Flycatcher looking up from a willow shoot, with two pale bars across its folded wing
 
   swainsons-thrush:
     name: Swainson’s Thrush
+    region: Canada
     scientific: Catharus ustulatus
     image: /images/birds/swainsons-thrush.webp
     alt: A Swainson’s Thrush standing on a root beside a fiddlehead, with a buff eye ring and spotted breast
 
   chestnut-backed-chickadee:
     name: Chestnut-backed Chickadee
+    region: Canada
     scientific: Poecile rufescens
     image: /images/birds/chestnut-backed-chickadee.webp
     height: 800
@@ -573,6 +661,7 @@ sketches:
 
   calliope-hummingbird:
     name: Calliope Hummingbird
+    region: Canada
     scientific: Selasphorus calliope
     image: /images/birds/calliope-hummingbird.webp
     height: 800
@@ -580,6 +669,7 @@ sketches:
 
   rufous-hummingbird:
     name: Rufous Hummingbird
+    region: Canada
     scientific: Selasphorus rufus
     image: /images/birds/rufous-hummingbird.webp
     height: 800
@@ -587,12 +677,14 @@ sketches:
 
   pine-siskin:
     name: Pine Siskin
+    region: Canada
     scientific: Spinus pinus
     image: /images/birds/pine-siskin.webp
     alt: A Pine Siskin holding a seed in its bill above a cluster of alder cones, with yellow flashes on its wing
 
   wood-duck:
     name: Wood Duck
+    region: Canada
     scientific: Aix sponsa
     image: /images/birds/wood-duck.webp
     height: 800
@@ -600,7 +692,24 @@ sketches:
 
   bewicks-wren:
     name: Bewick’s Wren
+    region: Canada
     scientific: Thryomanes bewickii
     image: /images/birds/bewicks-wren.webp
     height: 800
     alt: A Bewick’s Wren on a weathered fence post with a white eyebrow and a long barred tail tilted upwards
+
+  common-swift:
+    name: Common Swift
+    region: Europe
+    scientific: Apus apus
+    image: /images/birds/common-swift.webp
+    height: 800
+    alt: A Common Swift banking in flight with long curved wings and a short forked tail
+
+  hooded-crow:
+    name: Hooded Crow
+    region: Europe
+    scientific: Corvus cornix
+    image: /images/birds/hooded-crow.webp
+    height: 800
+    alt: A Hooded Crow with a dark head and bib standing on the corner of a stone wall

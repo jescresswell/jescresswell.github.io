@@ -8,7 +8,7 @@
     {% if artwork %}{% assign bird = choice %}{% endif %}
   {% endif %}
 {% endif %}
-<a class="bird{% if bird.inset_caption %} bird--inset{% endif %}" href="{{ '/gallery/' | relative_url }}"
-   title="View bird gallery" aria-label="View bird gallery ({{ bird.name | escape }})">
+<a class="bird{% if bird.inset_caption %} bird--inset{% endif %}" href="{{ '/life-list/' | relative_url }}#{{ bird.region | slugify }}"
+   title="View Life List" aria-label="View Life List ({{ bird.name | escape }})">
   {% include bird-figure.html bird=bird %}
 </a>

@@ -307,25 +307,54 @@ select { padding: 0 25px 0 11px; cursor: pointer; }
 }
 .bird i { display: block; color: var(--muted); font: italic 1rem/1.5 var(--serif); }
 
-/* Bird gallery */
-.gallery { max-width: 1120px; }
-.gallery .section-header { align-items: end; gap: 18px; padding-bottom: 22px; }
-.gallery .section-header p { margin-top: 8px; color: var(--muted); }
-.gallery-search { display: flex; align-items: center; gap: 14px; color: var(--muted); font-size: 1rem; }
-.gallery-search input { width: 12rem; }
-.gallery-search [role=status] { min-width: 3.5em; text-align: right; font-variant-numeric: tabular-nums; }
-.gallery-grid {
+/* Life List */
+.life-list { max-width: 1120px; }
+.life-list header p { margin-top: 8px; color: var(--muted); text-wrap: balance; }
+.life-list-controls {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  margin-top: 24px;
+  border-bottom: 1px solid var(--line);
+}
+.bird-regions { display: flex; flex-wrap: wrap; column-gap: 28px; }
+.bird-regions a {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding-block: 12px;
+  margin-bottom: -1px;
+  border-bottom: 3px solid transparent;
+  color: var(--muted);
+  font-weight: 600;
+}
+.bird-regions span { background: var(--tint); border-radius: 1em; padding: 1px 9px; font-size: .85rem; }
+.bird-regions a:hover { text-decoration: none; color: var(--blue); border-color: var(--line); }
+.bird-regions a[aria-current] { color: var(--blue); border-color: var(--orange); }
+.bird-regions a[aria-current] span { background: var(--blue); color: var(--paper); }
+.bird-search { display: flex; align-items: center; gap: 14px; margin-bottom: 10px; color: var(--muted); font-size: 1rem; }
+.bird-search input { width: 12rem; }
+.bird-search [role=status] { font-variant-numeric: tabular-nums; }
+.bird-search [role=status]:empty { display: none; }
+.bird-region h2 { margin-top: 32px; }
+.life-list:has(.bird-regions [aria-current]) .bird-region { scroll-margin-top: 100vh; }
+.bird-grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
+  justify-content: center;
   gap: 44px 3%;
   list-style: none;
   padding: 0;
   margin: 32px 0;
 }
-.gallery-grid a { display: block; color: var(--heading); cursor: zoom-in; }
-.gallery-grid a:hover { color: var(--blue); text-decoration: none; }
-.gallery-grid img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: contain; }
-.gallery figcaption {
+.bird-grid:has(> li:only-child) { grid-template-columns: minmax(0, 360px); }
+.bird-grid:has(> li:nth-child(2):last-child) { grid-template-columns: repeat(2, minmax(0, 360px)); }
+.bird-grid a { display: block; color: var(--heading); cursor: zoom-in; }
+.bird-grid a:hover { color: var(--blue); text-decoration: none; }
+.bird-grid img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: contain; }
+.life-list figcaption {
   display: block;
   text-align: center;
   text-wrap: balance;
@@ -333,9 +362,9 @@ select { padding: 0 25px 0 11px; cursor: pointer; }
   margin: 12px 0 0;
   font: 600 1.2rem/1.25 var(--serif);
 }
-.gallery figcaption i { display: block; margin-top: 3px; color: var(--muted); font: italic 1rem/1.35 var(--serif); }
-.gallery-empty { margin-block: 3rem; text-align: center; }
-.gallery-empty button { margin-left: .4em; }
+.life-list figcaption i { display: block; margin-top: 3px; color: var(--muted); font: italic 1rem/1.35 var(--serif); }
+.bird-empty { margin-block: 3rem; text-align: center; }
+.bird-empty button { margin-left: .4em; }
 
 .bird-viewer {
   width: 800px;
@@ -371,14 +400,14 @@ html:has(.bird-viewer[open]) { overflow: hidden; }
 .viewer-art figcaption i { font-size: 1.1rem; }
 
 @media (max-width: 980px) {
-  .gallery-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .bird-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 @media (max-width: 700px) {
-  .gallery-search { width: 100%; }
-  .gallery-search input { width: 100%; }
-  .gallery-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 30px 5%; margin-block: 24px; }
-  .gallery-grid figcaption { font-size: 1.03rem; margin-top: 8px; }
-  .gallery-grid figcaption i { font-size: .9rem; }
+  .bird-search { width: 100%; order: -1; margin-bottom: 0; }
+  .bird-search input { width: 100%; }
+  .bird-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 30px 5%; margin-block: 24px; }
+  .bird-grid figcaption { font-size: 1.03rem; margin-top: 8px; }
+  .bird-grid figcaption i { font-size: .9rem; }
   .bird-viewer { padding-inline: 12px; }
   .viewer-art figcaption { font-size: 1.22rem; }
   .viewer-art figcaption i { font-size: .95rem; }
