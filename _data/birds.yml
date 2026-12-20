@@ -792,3 +792,119 @@ sketches:
     image: /images/birds/hooded-crow.webp
     height: 800
     alt: A Hooded Crow with a dark head and bib standing on the corner of a stone wall
+
+  superb-fairywren:
+    name: Superb Fairywren
+    region: Australia
+    scientific: Malurus cyaneus
+    image: /images/birds/superb-fairywren.webp
+    height: 800
+    alt: A male Superb Fairywren balancing on a grass stem, with a black and bright blue head, grey back and raised grey tail
+
+  southern-cassowary:
+    name: Southern Cassowary
+    region: Australia
+    scientific: Casuarius casuarius
+    image: /images/birds/southern-cassowary.webp
+    alt: A Southern Cassowary striding over leaf litter, with a tall brown casque, a blue neck and two red wattles
+
+  wompoo-fruit-dove:
+    name: Wompoo Fruit-Dove
+    region: Australia
+    scientific: Megaloprepia magnifica
+    image: /images/birds/wompoo-fruit-dove.webp
+    alt: A Wompoo Fruit-Dove looking back over its green wing on a fruiting branch, with a purple breast and red and yellow bill
+
+  australian-pelican:
+    name: Australian Pelican
+    region: Australia
+    scientific: Pelecanus conspicillatus
+    image: /images/birds/australian-pelican.webp
+    height: 533
+    alt: An Australian Pelican swimming to the right, with a long pink bill and white wing feathers overlapping black flight feathers
+
+  spangled-drongo:
+    name: Spangled Drongo
+    region: Australia
+    scientific: Dicrurus bracteatus
+    image: /images/birds/spangled-drongo.webp
+    alt: A red-eyed Spangled Drongo perched on a wire, with blue spangles at its throat and a forked tail that flares into rounded tips
+
+  white-browed-scrubwren:
+    name: White-browed Scrubwren
+    region: Australia
+    scientific: Sericornis frontalis
+    image: /images/birds/white-browed-scrubwren.webp
+    height: 640
+    alt: A White-browed Scrubwren with a white stripe above its pale eye leaning down to inspect a curled leaf
+
+  australasian-darter:
+    name: Australasian Darter
+    region: Australia
+    scientific: Anhinga novaehollandiae
+    image: /images/birds/australasian-darter.webp
+    height: 800
+    alt: A swimming Australasian Darter with only its head and long neck above the ripples, its pointed golden bill tilted up
+
+  fairy-martin:
+    name: Fairy Martin
+    region: Australia
+    scientific: Petrochelidon ariel
+    image: /images/birds/fairy-martin.webp
+    height: 533
+    alt: A chestnut-capped Fairy Martin perched sideways on a wire, showing its blue-black back and turning its head toward the viewer
+
+  little-heron:
+    name: Little Heron
+    region: Australia
+    scientific: Butorides atricapilla
+    image: /images/birds/little-heron.webp
+    alt: A Little Heron perched on a mangrove branch, its yellow eye and long pointed bill facing left
+
+  gray-teal:
+    name: Gray Teal
+    region: Australia
+    scientific: Anas gracilis
+    image: /images/birds/gray-teal.webp
+    height: 533
+    alt: A red-eyed Gray Teal with a blue-grey bill swimming left across gently rippling water
+
+  black-swan:
+    name: Black Swan
+    region: Australia
+    scientific: Cygnus atratus
+    image: /images/birds/black-swan.webp
+    height: 800
+    alt: A Black Swan gliding left with its long neck curved and a white band near the tip of its red bill
+
+  chestnut-teal:
+    name: Chestnut Teal
+    region: Australia
+    scientific: Anas castanea
+    image: /images/birds/chestnut-teal.webp
+    height: 800
+    alt: A male Chestnut Teal with a green head and chestnut flanks standing beside a tuft of grass
+
+  pied-stilt:
+    name: Pied Stilt
+    region: Australia
+    scientific: Himantopus leucocephalus
+    image: /images/birds/pied-stilt.webp
+    height: 800
+    alt: A Pied Stilt with a black patch down the back of its white neck wading on long pink legs
+
+  scarlet-myzomela:
+    name: Scarlet Myzomela
+    region: Australia
+    scientific: Myzomela sanguinolenta
+    image: /images/birds/scarlet-myzomela.webp
+    height: 800
+    alt: A male Scarlet Myzomela leaning down from a twig to feed at a bottlebrush flower
+
+  yellow-tailed-black-cockatoo:
+    name: Yellow-tailed Black-Cockatoo
+    region: Australia
+    scientific: Zanda funerea
+    image: /images/birds/yellow-tailed-black-cockatoo.webp
+    height: 640
+    alt: A female Yellow-tailed Black-Cockatoo in flight with a pale bill, feet tucked up and yellow panels in her fanned tail
