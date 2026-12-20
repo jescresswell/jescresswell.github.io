@@ -698,6 +698,85 @@ sketches:
     height: 800
     alt: A Bewick’s Wren on a weathered fence post with a white eyebrow and a long barred tail tilted upwards
 
+  american-tree-sparrow:
+    name: American Tree Sparrow
+    region: Canada
+    scientific: Spizelloides arborea
+    image: /images/birds/american-tree-sparrow.webp
+    alt: An American Tree Sparrow with a rusty cap and a two-toned bill perched on a dry seed stalk
+
+  american-wigeon:
+    name: American Wigeon
+    region: Canada
+    scientific: Mareca americana
+    image: /images/birds/american-wigeon.webp
+    height: 400
+    alt: A male American Wigeon floating low on the water, with a white crown and a green stripe behind its eye
+
+  great-black-backed-gull:
+    name: Great Black-backed Gull
+    region: Canada
+    scientific: Larus marinus
+    image: /images/birds/great-black-backed-gull.webp
+    height: 800
+    alt: A Great Black-backed Gull standing on a rock, with pink legs, dark folded wings and a red spot near the tip of its yellow bill
+
+  northern-shoveler:
+    name: Northern Shoveler
+    region: Canada
+    scientific: Spatula clypeata
+    image: /images/birds/northern-shoveler.webp
+    height: 410
+    alt: A male Northern Shoveler skimming duckweed with its broad bill, its green head held just above the water
+
+  gadwall:
+    name: Gadwall
+    region: Canada
+    scientific: Mareca strepera
+    image: /images/birds/gadwall.webp
+    height: 800
+    alt: A male Gadwall banking in flight, showing its black rump and white wing patches edged in black and chestnut
+
+  common-goldeneye:
+    name: Common Goldeneye
+    region: Canada
+    scientific: Bucephala clangula
+    image: /images/birds/common-goldeneye.webp
+    height: 534
+    alt: A male Common Goldeneye with its black head thrown back onto its folded wing and its slightly open bill pointing skyward
+
+  common-merganser:
+    name: Common Merganser
+    region: Canada
+    scientific: Mergus merganser
+    image: /images/birds/common-merganser.webp
+    height: 400
+    alt: A female Common Merganser resting on a river rock, with a chestnut crest swept down the nape and a slim red bill
+
+  hooded-merganser:
+    name: Hooded Merganser
+    region: Canada
+    scientific: Lophodytes cucullatus
+    image: /images/birds/hooded-merganser.webp
+    height: 400
+    alt: A male Hooded Merganser floating with its head tucked low, tail raised and a white wedge behind its golden eye
+
+  white-winged-scoter:
+    name: White-winged Scoter
+    region: Canada
+    scientific: Melanitta deglandi
+    image: /images/birds/white-winged-scoter.webp
+    height: 533
+    alt: A male White-winged Scoter flying low over waves, showing white wing patches and a white crescent below its eye
+
+  american-coot:
+    name: American Coot
+    region: Canada
+    scientific: Fulica americana
+    image: /images/birds/american-coot.webp
+    height: 800
+    alt: An American Coot with a white bill and red eye striding past a tuft of grass on long greenish toes
+
   common-swift:
     name: Common Swift
     region: Europe
