@@ -1061,3 +1061,42 @@ sketches:
     scientific: Cracticus torquatus
     image: /images/birds/gray-butcherbird.webp
     alt: A Gray Butcherbird looking down from a wire, with a black cap, white collar and a hooked tip on its bill
+
+  eurasian-coot:
+    name: Eurasian Coot
+    region: Australia
+    scientific: Fulica atra
+    image: /images/birds/eurasian-coot.webp
+    height: 640
+    alt: An approaching Eurasian Coot with a red eye, a broad white forehead shield and an unmarked white bill
+
+  little-pied-cormorant:
+    name: Little Pied Cormorant
+    region: Australia
+    scientific: Microcarbo melanoleucos
+    image: /images/birds/little-pied-cormorant.webp
+    alt: A Little Pied Cormorant perched on a branch above the water, its short yellow bill tilted upward
+
+  dusky-moorhen:
+    name: Dusky Moorhen
+    region: Australia
+    scientific: Gallinula tenebrosa
+    image: /images/birds/dusky-moorhen.webp
+    height: 800
+    alt: A Dusky Moorhen reaching down to duckweed with the yellow tip of its red bill
+
+  noisy-miner:
+    name: Noisy Miner
+    region: Australia
+    scientific: Manorina melanocephala
+    image: /images/birds/noisy-miner.webp
+    height: 800
+    alt: A Noisy Miner with a yellow patch behind its eye turning toward a red eucalyptus blossom
+
+  australian-magpie:
+    name: Australian Magpie
+    region: Australia
+    scientific: Gymnorhina tibicen
+    image: /images/birds/australian-magpie.webp
+    height: 800
+    alt: An Australian Magpie singing on the grass, showing its white nape and black-tipped bill
