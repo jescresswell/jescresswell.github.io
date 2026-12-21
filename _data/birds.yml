@@ -908,3 +908,79 @@ sketches:
     image: /images/birds/yellow-tailed-black-cockatoo.webp
     height: 640
     alt: A female Yellow-tailed Black-Cockatoo in flight with a pale bill, feet tucked up and yellow panels in her fanned tail
+
+  red-browed-finch:
+    name: Red-browed Finch
+    region: Australia
+    scientific: Neochmia temporalis
+    image: /images/birds/red-browed-finch.webp
+    height: 800
+    alt: A Red-browed Finch with a broad red eyebrow and olive back gripping a grass stem as it reaches for seeds
+
+  nankeen-kestrel:
+    name: Nankeen Kestrel
+    region: Australia
+    scientific: Falco cenchroides
+    image: /images/birds/nankeen-kestrel.webp
+    height: 640
+    alt: A male Nankeen Kestrel hovering with raised wings and a black band just inside the pale tips of its fanned tail
+
+  australian-raven:
+    name: Australian Raven
+    region: Australia
+    scientific: Corvus coronoides
+    image: /images/birds/australian-raven.webp
+    height: 640
+    alt: A pale-eyed Australian Raven calling from a fence post with its throat feathers flared and tail lowered below its folded wings
+
+  rufous-whistler:
+    name: Rufous Whistler
+    region: Australia
+    scientific: Pachycephala rufiventris
+    image: /images/birds/rufous-whistler.webp
+    alt: A male Rufous Whistler looking up from a twig, with a white throat framed by a black collar above a rust-coloured breast
+
+  little-wattlebird:
+    name: Little Wattlebird
+    region: Australia
+    scientific: Anthochaera chrysoptera
+    image: /images/birds/little-wattlebird.webp
+    alt: A streaked Little Wattlebird reaching up to probe a golden banksia flower with its curved bill
+
+  silvereye:
+    name: Silvereye
+    region: Australia
+    scientific: Zosterops lateralis
+    image: /images/birds/silvereye.webp
+    height: 800
+    alt: A Silvereye with a white eye ring and olive wings holding a purple berry in its bill
+
+  new-holland-honeyeater:
+    name: New Holland Honeyeater
+    region: Australia
+    scientific: Phylidonyris novaehollandiae
+    image: /images/birds/new-holland-honeyeater.webp
+    height: 640
+    alt: A New Holland Honeyeater hanging upside down from a stem to reach a pink grevillea flower
+
+  red-whiskered-bulbul:
+    name: Red-whiskered Bulbul
+    region: Australia
+    scientific: Pycnonotus jocosus
+    image: /images/birds/red-whiskered-bulbul.webp
+    alt: A Red-whiskered Bulbul perched on a wire with a pointed black crest, red cheek patch and white-tipped tail
+
+  tawny-grassbird:
+    name: Tawny Grassbird
+    region: Australia
+    scientific: Cincloramphus timoriensis
+    image: /images/birds/tawny-grassbird.webp
+    height: 800
+    alt: A Tawny Grassbird balancing between two grass stems, showing its rusty crown, streaked back and long tail
+
+  red-wattlebird:
+    name: Red Wattlebird
+    region: Australia
+    scientific: Anthochaera carunculata
+    image: /images/birds/red-wattlebird.webp
+    alt: A Red Wattlebird clinging to a sloping branch, showing its red wattles, streaked breast and yellow belly
