@@ -1139,3 +1139,41 @@ sketches:
     image: /images/birds/eurasian-whimbrel.webp
     height: 640
     alt: A Eurasian Whimbrel stepping through shallow water, showing its striped head and long downcurved bill
+
+  australian-tern:
+    name: Australian Tern
+    region: Australia
+    scientific: Gelochelidon macrotarsa
+    image: /images/birds/australian-tern.webp
+    height: 640
+    alt: An Australian Tern with a black cap and stout black bill resting on one leg beside a shell
+
+  great-knot:
+    name: Great Knot
+    region: Australia
+    scientific: Calidris tenuirostris
+    image: /images/birds/great-knot.webp
+    height: 640
+    alt: A Great Knot with a spotted breast and chestnut shoulder feathers probing the shallows
+
+  eastern-cattle-egret:
+    name: Eastern Cattle Egret
+    region: Australia
+    scientific: Ardea coromanda
+    image: /images/birds/eastern-cattle-egret.webp
+    alt: An Eastern Cattle Egret with a buff-orange head and neck stepping through short grass
+
+  large-billed-gerygone:
+    name: Large-billed Gerygone
+    region: Australia
+    scientific: Gerygone magnirostris
+    image: /images/birds/large-billed-gerygone.webp
+    alt: A Large-billed Gerygone looking up from a mangrove twig, with a large reddish-brown eye framed by pale crescents
+
+  red-necked-stint:
+    name: Red-necked Stint
+    region: Australia
+    scientific: Calidris ruficollis
+    image: /images/birds/red-necked-stint.webp
+    height: 640
+    alt: A Red-necked Stint with a rust-red throat and short black bill striding past a strand of seaweed
