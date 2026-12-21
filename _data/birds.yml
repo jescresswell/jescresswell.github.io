@@ -1022,3 +1022,42 @@ sketches:
     image: /images/birds/greylag-goose.webp
     height: 640
     alt: A Greylag Goose with a bright orange bill and pink webbed feet striding across grass
+
+  hardhead:
+    name: Hardhead
+    region: Australia
+    scientific: Aythya australis
+    image: /images/birds/hardhead.webp
+    height: 640
+    alt: A male Hardhead floating low on the water, with a white iris and a light blue wedge near the dark tip of its bill
+
+  australasian-swamphen:
+    name: Australasian Swamphen
+    region: Australia
+    scientific: Porphyrio melanotus
+    image: /images/birds/australasian-swamphen.webp
+    height: 800
+    alt: An Australasian Swamphen with a red forehead shield and blue neck lifting a long-toed foot from shallow water
+
+  pacific-koel:
+    name: Pacific Koel
+    region: Australia
+    scientific: Eudynamys orientalis
+    image: /images/birds/pacific-koel.webp
+    height: 800
+    alt: A male Pacific Koel with black plumage and a red eye leaning toward a berry, its long tail raised above a slender branch
+
+  maned-duck:
+    name: Maned Duck
+    region: Australia
+    scientific: Chenonetta jubata
+    image: /images/birds/maned-duck.webp
+    height: 800
+    alt: A male Maned Duck standing in grass, showing a short brown mane, a speckled breast and dark stripes along its back
+
+  gray-butcherbird:
+    name: Gray Butcherbird
+    region: Australia
+    scientific: Cracticus torquatus
+    image: /images/birds/gray-butcherbird.webp
+    alt: A Gray Butcherbird looking down from a wire, with a black cap, white collar and a hooked tip on its bill
