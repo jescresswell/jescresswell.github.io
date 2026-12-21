@@ -984,3 +984,41 @@ sketches:
     scientific: Anthochaera carunculata
     image: /images/birds/red-wattlebird.webp
     alt: A Red Wattlebird clinging to a sloping branch, showing its red wattles, streaked breast and yellow belly
+
+  australasian-grebe:
+    name: Australasian Grebe
+    region: Australia
+    scientific: Tachybaptus novaehollandiae
+    image: /images/birds/australasian-grebe.webp
+    height: 640
+    alt: An Australasian Grebe swimming low in the water, with a chestnut neck and a very pale yellow spot at the base of its bill
+
+  little-corella:
+    name: Little Corella
+    region: Australia
+    scientific: Cacatua sanguinea
+    image: /images/birds/little-corella.webp
+    alt: A white Little Corella gripping a sloping branch, with a blue eye-ring and a touch of pink above its bill
+
+  pied-currawong:
+    name: Pied Currawong
+    region: Australia
+    scientific: Strepera graculina
+    image: /images/birds/pied-currawong.webp
+    alt: A yellow-eyed Pied Currawong perched on a broken stump, looking up to the left with its white-tipped tail hanging beside the wood
+
+  crested-pigeon:
+    name: Crested Pigeon
+    region: Australia
+    scientific: Ocyphaps lophotes
+    image: /images/birds/crested-pigeon.webp
+    height: 800
+    alt: A Crested Pigeon standing in short grass, with a fine black crest and green and violet markings on its barred wing
+
+  greylag-goose:
+    name: Greylag Goose
+    region: Australia
+    scientific: Anser anser
+    image: /images/birds/greylag-goose.webp
+    height: 640
+    alt: A Greylag Goose with a bright orange bill and pink webbed feet striding across grass
