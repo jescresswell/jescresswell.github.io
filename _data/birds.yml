@@ -1100,3 +1100,42 @@ sketches:
     image: /images/birds/australian-magpie.webp
     height: 800
     alt: An Australian Magpie singing on the grass, showing its white nape and black-tipped bill
+
+  brown-booby:
+    name: Brown Booby
+    region: Australia
+    scientific: Sula leucogaster
+    image: /images/birds/brown-booby.webp
+    height: 800
+    alt: A Brown Booby with a pale straw-yellow bill standing on a rock with both yellow webbed feet visible
+
+  brown-noddy:
+    name: Brown Noddy
+    region: Australia
+    scientific: Anous stolidus
+    image: /images/birds/brown-noddy.webp
+    alt: A Brown Noddy resting on a wooden post, its pale crown and dark bill turned to the left
+
+  lesser-crested-tern:
+    name: Lesser Crested Tern
+    region: Australia
+    scientific: Thalasseus bengalensis
+    image: /images/birds/lesser-crested-tern.webp
+    height: 640
+    alt: A Lesser Crested Tern in side view flying to the right, its orange bill pointing forward and dark-tipped wings raised
+
+  greater-crested-tern:
+    name: Greater Crested Tern
+    region: Australia
+    scientific: Thalasseus bergii
+    image: /images/birds/greater-crested-tern.webp
+    height: 640
+    alt: A Greater Crested Tern standing on wet sand, with a narrow white forehead above its yellow bill
+
+  eurasian-whimbrel:
+    name: Eurasian Whimbrel
+    region: Australia
+    scientific: Numenius phaeopus
+    image: /images/birds/eurasian-whimbrel.webp
+    height: 640
+    alt: A Eurasian Whimbrel stepping through shallow water, showing its striped head and long downcurved bill
