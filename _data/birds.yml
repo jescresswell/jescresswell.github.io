@@ -1216,3 +1216,80 @@ sketches:
     image: /images/birds/bar-tailed-godwit.webp
     height: 800
     alt: A Bar-tailed Godwit landing with wings raised, barred tail spread and long pink and black bill extended
+
+  pacific-golden-plover:
+    name: Pacific Golden-Plover
+    region: Australia
+    scientific: Pluvialis fulva
+    image: /images/birds/pacific-golden-plover.webp
+    height: 800
+    alt: A Pacific Golden-Plover with gold and brown markings on its back standing beside an open shell
+
+  little-black-cormorant:
+    name: Little Black Cormorant
+    region: Australia
+    scientific: Phalacrocorax sulcirostris
+    image: /images/birds/little-black-cormorant.webp
+    height: 640
+    alt: A green-eyed Little Black Cormorant drying its outstretched wings on a half-submerged log
+
+  white-faced-heron:
+    name: White-faced Heron
+    region: Australia
+    scientific: Egretta novaehollandiae
+    image: /images/birds/white-faced-heron.webp
+    height: 800
+    alt: A White-faced Heron bending its long blue-grey neck to look into a shallow pool beside a mossy rock
+
+  magpie-lark:
+    name: Magpie-lark
+    region: Australia
+    scientific: Grallina cyanoleuca
+    image: /images/birds/magpie-lark.webp
+    height: 800
+    alt: A female Magpie-lark with a white throat and a dark stripe through its pale eye striding past a fallen leaf
+
+  willie-wagtail:
+    name: Willie Wagtail
+    region: Australia
+    scientific: Rhipidura leucophrys
+    image: /images/birds/willie-wagtail.webp
+    height: 640
+    alt: A Willie Wagtail perched on a rope with its tail fanned out to the right, watching a small flying insect
+
+  far-eastern-curlew:
+    name: Far Eastern Curlew
+    region: Australia
+    scientific: Numenius madagascariensis
+    image: /images/birds/far-eastern-curlew.webp
+    height: 640
+    alt: A Far Eastern Curlew lifting off from the shallows, its long downcurved bill in profile and water droplets trailing from its feet
+
+  royal-spoonbill:
+    name: Royal Spoonbill
+    region: Australia
+    scientific: Platalea regia
+    image: /images/birds/royal-spoonbill.webp
+    alt: A Royal Spoonbill with white nape plumes and a black spoon-shaped bill standing in rippling water beside a tuft of rushes
+
+  bush-thick-knee:
+    name: Bush Thick-knee
+    region: Australia
+    scientific: Burhinus grallarius
+    image: /images/birds/bush-thick-knee.webp
+    alt: A yellow-eyed Bush Thick-knee standing on long olive legs among fallen leaves and a gum nut
+
+  peaceful-dove:
+    name: Peaceful Dove
+    region: Australia
+    scientific: Geopelia placida
+    image: /images/birds/peaceful-dove.webp
+    height: 640
+    alt: A Peaceful Dove with a blue eye ring and fine bars on its neck pausing beside fallen grass seeds
+
+  black-butcherbird:
+    name: Black Butcherbird
+    region: Australia
+    scientific: Melloria quoyi
+    image: /images/birds/black-butcherbird.webp
+    alt: A Black Butcherbird looking back over its shoulder from a mangrove branch, showing its pale blue bill with a hooked black tip
