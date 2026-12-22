@@ -1293,3 +1293,41 @@ sketches:
     scientific: Melloria quoyi
     image: /images/birds/black-butcherbird.webp
     alt: A Black Butcherbird looking back over its shoulder from a mangrove branch, showing its pale blue bill with a hooked black tip
+
+  variegated-fairywren:
+    name: Variegated Fairywren
+    region: Australia
+    scientific: Malurus lamberti
+    image: /images/birds/variegated-fairywren.webp
+    height: 800
+    alt: A male Variegated Fairywren with a chestnut shoulder and raised blue-grey tail peering down at a curl of gum bark
+
+  sulphur-crested-cockatoo:
+    name: Sulphur-crested Cockatoo
+    region: Australia
+    scientific: Cacatua galerita
+    image: /images/birds/sulphur-crested-cockatoo.webp
+    alt: A Sulphur-crested Cockatoo perched on a broken limb with its yellow crest raised above its dark hooked bill
+
+  australian-spectacled-monarch:
+    name: Australian Spectacled Monarch
+    region: Australia
+    scientific: Symposiachrus trivirgatus
+    image: /images/birds/australian-spectacled-monarch.webp
+    alt: An Australian Spectacled Monarch perched on a slender vine, with a golden-orange cheek between its black eye mask and throat patch
+
+  laughing-kookaburra:
+    name: Laughing Kookaburra
+    region: Australia
+    scientific: Dacelo novaeguineae
+    image: /images/birds/laughing-kookaburra.webp
+    height: 800
+    alt: A Laughing Kookaburra perched on a fence rail with a brown eye stripe, blue flecks on its folded wing and a barred tail
+
+  helmeted-friarbird:
+    name: Helmeted Friarbird
+    region: Australia
+    scientific: Philemon buceroides
+    image: /images/birds/helmeted-friarbird.webp
+    height: 640
+    alt: A Helmeted Friarbird reaching towards a red gum blossom with a sturdy curved bill and a rounded ridge at its base
