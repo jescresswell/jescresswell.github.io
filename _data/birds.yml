@@ -1369,3 +1369,42 @@ sketches:
     scientific: Anseranas semipalmata
     image: /images/birds/magpie-goose.webp
     alt: A Magpie Goose with a pale blue tip to its pink bill standing on orange legs beside marsh grass
+
+  pacific-black-duck:
+    name: Pacific Black Duck
+    region: Australia
+    scientific: Anas superciliosa
+    image: /images/birds/pacific-black-duck.webp
+    height: 533
+    alt: A Pacific Black Duck swimming to the right with dark stripes across its face and a flash of green on its folded wing
+
+  australian-brushturkey:
+    name: Australian Brushturkey
+    region: Australia
+    scientific: Alectura lathami
+    image: /images/birds/australian-brushturkey.webp
+    height: 533
+    alt: An Australian Brushturkey with a fanned tail and a yellow wattle hanging from its red neck rakes dry leaves backwards
+
+  brown-honeyeater:
+    name: Brown Honeyeater
+    region: Australia
+    scientific: Lichmera indistincta
+    image: /images/birds/brown-honeyeater.webp
+    alt: A Brown Honeyeater with a yellow patch behind its eye reaching for a red bottlebrush flower
+
+  torresian-imperial-pigeon:
+    name: Torresian Imperial-Pigeon
+    region: Australia
+    scientific: Ducula spilorrhoa
+    image: /images/birds/torresian-imperial-pigeon.webp
+    height: 640
+    alt: A white Torresian Imperial-Pigeon in flight with dark outer wing feathers and pale blue-grey feet tucked under its belly
+
+  masked-lapwing:
+    name: Masked Lapwing
+    region: Australia
+    scientific: Vanellus miles
+    image: /images/birds/masked-lapwing.webp
+    height: 800
+    alt: A Masked Lapwing calling as it strides through short grass, with yellow facial wattles and a black collar on the sides of its breast
