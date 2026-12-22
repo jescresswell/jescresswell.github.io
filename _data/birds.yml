@@ -1331,3 +1331,41 @@ sketches:
     image: /images/birds/helmeted-friarbird.webp
     height: 640
     alt: A Helmeted Friarbird reaching towards a red gum blossom with a sturdy curved bill and a rounded ridge at its base
+
+  black-bittern:
+    name: Black Bittern
+    region: Australia
+    scientific: Botaurus flavicollis
+    image: /images/birds/black-bittern.webp
+    alt: A Black Bittern gripping a sloping branch, its raised bill revealing a golden stripe along the side of its neck
+
+  orange-footed-megapode:
+    name: Orange-footed Megapode
+    region: Australia
+    scientific: Megapodius reinwardt
+    image: /images/birds/orange-footed-megapode.webp
+    height: 800
+    alt: An Orange-footed Megapode with a pointed brown crest lifting one large orange foot over a dry leaf
+
+  plumed-egret:
+    name: Plumed Egret
+    region: Australia
+    scientific: Ardea plumifera
+    image: /images/birds/plumed-egret.webp
+    height: 800
+    alt: A Plumed Egret standing on broken reeds with its neck tucked in and fine white plumes fanning past its tail
+
+  australian-white-ibis:
+    name: Australian White Ibis
+    region: Australia
+    scientific: Threskiornis molucca
+    image: /images/birds/australian-white-ibis.webp
+    height: 640
+    alt: An Australian White Ibis banking to the right with black-tipped wings spread wide and its curved bill in profile
+
+  magpie-goose:
+    name: Magpie Goose
+    region: Australia
+    scientific: Anseranas semipalmata
+    image: /images/birds/magpie-goose.webp
+    alt: A Magpie Goose with a pale blue tip to its pink bill standing on orange legs beside marsh grass
