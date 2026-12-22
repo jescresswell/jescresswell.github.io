@@ -1177,3 +1177,42 @@ sketches:
     image: /images/birds/red-necked-stint.webp
     height: 640
     alt: A Red-necked Stint with a rust-red throat and short black bill striding past a strand of seaweed
+
+  australasian-figbird:
+    name: Australasian Figbird
+    region: Australia
+    scientific: Sphecotheres vieilloti
+    image: /images/birds/australasian-figbird.webp
+    alt: A male Australasian Figbird with a red eye patch and yellow breast leaning towards two figs
+
+  curlew-sandpiper:
+    name: Curlew Sandpiper
+    region: Australia
+    scientific: Calidris ferruginea
+    image: /images/birds/curlew-sandpiper.webp
+    height: 640
+    alt: A Curlew Sandpiper wading in shallow water with a droplet falling from its downcurved bill
+
+  sharp-tailed-sandpiper:
+    name: Sharp-tailed Sandpiper
+    region: Australia
+    scientific: Calidris acuminata
+    image: /images/birds/sharp-tailed-sandpiper.webp
+    height: 800
+    alt: A Sharp-tailed Sandpiper looking back over its patterned wing, showing a chestnut crown and white eyebrow
+
+  common-greenshank:
+    name: Common Greenshank
+    region: Australia
+    scientific: Tringa nebularia
+    image: /images/birds/common-greenshank.webp
+    height: 800
+    alt: A Common Greenshank stepping out of the shallows with one long olive-green leg raised
+
+  bar-tailed-godwit:
+    name: Bar-tailed Godwit
+    region: Australia
+    scientific: Limosa lapponica
+    image: /images/birds/bar-tailed-godwit.webp
+    height: 800
+    alt: A Bar-tailed Godwit landing with wings raised, barred tail spread and long pink and black bill extended
