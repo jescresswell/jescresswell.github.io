@@ -1476,3 +1476,40 @@ sketches:
     image: /images/birds/warbling-white-eye.webp
     height: 800
     alt: A Warbling White-eye leaning down from a twig to reach a pink plum blossom
+
+  asian-tit:
+    name: Asian Tit
+    region: Asia
+    scientific: Parus cinereus
+    image: /images/birds/asian-tit.webp
+    alt: An Asian Tit perched on a budding twig with white cheeks and a black stripe down its breast
+
+  japanese-cormorant:
+    name: Japanese Cormorant
+    region: Asia
+    scientific: Phalacrocorax capillatus
+    image: /images/birds/japanese-cormorant.webp
+    alt: A Japanese Cormorant standing on a coastal rock, with a white cheek patch against its black neck and a yellow mark below its green eye
+
+  large-billed-crow:
+    name: Large-billed Crow
+    region: Asia
+    scientific: Corvus macrorhynchos
+    image: /images/birds/large-billed-crow.webp
+    height: 800
+    alt: A Large-billed Crow leaning forward on a bare branch with its heavy bill open in a call
+
+  oriental-turtle-dove:
+    name: Oriental Turtle-Dove
+    region: Asia
+    scientific: Streptopelia orientalis
+    image: /images/birds/oriental-turtle-dove.webp
+    height: 640
+    alt: An Oriental Turtle-Dove resting on the ground with a striped neck patch and scalloped chestnut wing markings
+
+  vinous-throated-parrotbill:
+    name: Vinous-throated Parrotbill
+    region: Asia
+    scientific: Suthora webbiana
+    image: /images/birds/vinous-throated-parrotbill.webp
+    alt: A Vinous-throated Parrotbill with a cinnamon crown and pink throat gripping a tall reed
