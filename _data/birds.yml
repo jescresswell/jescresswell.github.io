@@ -1439,3 +1439,40 @@ sketches:
     image: /images/birds/nankeen-night-heron.webp
     height: 800
     alt: A Nankeen Night Heron crouching on a branch with its black crown tucked low against its cinnamon back
+
+  gray-backed-thrush:
+    name: Gray-backed Thrush
+    region: Asia
+    scientific: Turdus hortulorum
+    image: /images/birds/gray-backed-thrush.webp
+    height: 800
+    alt: A male Gray-backed Thrush with a gray breast and orange flanks looking up beside a fallen leaf
+
+  little-egret:
+    name: Little Egret
+    region: Asia
+    scientific: Egretta garzetta
+    image: /images/birds/little-egret.webp
+    alt: A Little Egret stepping through shallow water with one yellow foot raised and two white plumes trailing from its head
+
+  japanese-bush-warbler:
+    name: Japanese Bush Warbler
+    region: Asia
+    scientific: Horornis diphone
+    image: /images/birds/japanese-bush-warbler.webp
+    alt: A Japanese Bush Warbler singing with its bill tilted upward on a curved bamboo stem
+
+  oriental-greenfinch:
+    name: Oriental Greenfinch
+    region: Asia
+    scientific: Chloris sinica
+    image: /images/birds/oriental-greenfinch.webp
+    alt: An Oriental Greenfinch looking over its shoulder, showing yellow markings on its folded wing and tail
+
+  warbling-white-eye:
+    name: Warbling White-eye
+    region: Asia
+    scientific: Zosterops japonicus
+    image: /images/birds/warbling-white-eye.webp
+    height: 800
+    alt: A Warbling White-eye leaning down from a twig to reach a pink plum blossom
