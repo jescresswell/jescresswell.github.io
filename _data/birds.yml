@@ -1408,3 +1408,34 @@ sketches:
     image: /images/birds/masked-lapwing.webp
     height: 800
     alt: A Masked Lapwing calling as it strides through short grass, with yellow facial wattles and a black collar on the sides of its breast
+
+  rainbow-lorikeet:
+    name: Rainbow Lorikeet
+    region: Australia
+    scientific: Trichoglossus moluccanus
+    image: /images/birds/rainbow-lorikeet.webp
+    alt: A Rainbow Lorikeet with a blue head and orange breast reaching up to pink gum blossoms on a slender branch
+
+  silver-gull:
+    name: Silver Gull
+    region: Australia
+    scientific: Chroicocephalus novaehollandiae
+    image: /images/birds/silver-gull.webp
+    height: 640
+    alt: A Silver Gull with a red bill and white spots on its black wingtips standing in shallow water
+
+  welcome-swallow:
+    name: Welcome Swallow
+    region: Australia
+    scientific: Hirundo neoxena
+    image: /images/birds/welcome-swallow.webp
+    height: 800
+    alt: A Welcome Swallow banking toward the viewer, showing its rusty throat, pale underwings and short forked tail
+
+  nankeen-night-heron:
+    name: Nankeen Night Heron
+    region: Australia
+    scientific: Nycticorax caledonicus
+    image: /images/birds/nankeen-night-heron.webp
+    height: 800
+    alt: A Nankeen Night Heron crouching on a branch with its black crown tucked low against its cinnamon back
