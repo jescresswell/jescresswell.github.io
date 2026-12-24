@@ -1,5 +1,6 @@
-const regions = Array.from(document.querySelectorAll('.bird-region'));
-const regionLinks = document.querySelectorAll('.bird-regions a');
+const allRegions = document.querySelector('.bird-regions button');
+const regionLinks = Array.from(document.querySelectorAll('.bird-regions a'));
+const results = document.querySelector('.bird-results');
 const search = document.querySelector('.bird-search');
 const query = search.querySelector('input');
 const count = search.querySelector('[role="status"]');
@@ -17,48 +18,78 @@ const drawings = Array.from(document.querySelectorAll('.bird-grid li'), item => 
   name: simplify(item.textContent),
   figure: item.querySelector('figure')
 }));
-let activeRegion;
+let activeRegion = regionFromHash();
+let searchAll = true;
 let matches;
 let current;
 
+function regionFromHash() {
+  return regionLinks.find(link => link.hash === location.hash) || regionLinks[0];
+}
+
 function searchBirds() {
-  const terms = simplify(query.value).trim().split(/\s+/);
-  matches = drawings.filter(({ item, region, name }) => {
-    if (region !== activeRegion) return false;
+  const text = simplify(query.value).trim();
+  const terms = text.split(/\s+/);
+  const acrossRegions = Boolean(text && searchAll);
+  const totals = new Map();
+  matches = [];
+  let total = 0;
+  for (const drawing of drawings) {
+    const { item, region, name } = drawing;
     item.hidden = !terms.every(term => name.includes(term));
-    return !item.hidden;
-  });
-  count.textContent = query.value.trim() ? matches.length + (matches.length === 1 ? ' bird' : ' birds') : '';
+    if (item.hidden) continue;
+    total++;
+    totals.set(region, (totals.get(region) || 0) + 1);
+    if (acrossRegions || activeRegion.hash === '#' + region.id) matches.push(drawing);
+  }
+  // Combine matches into a single grid without moving or duplicating the figures.
+  results.classList.toggle('bird-grid', acrossRegions);
+  allRegions.hidden = !text;
+  allRegions.querySelector('span').textContent = total;
+  allRegions.setAttribute('aria-pressed', String(acrossRegions));
+  for (const link of regionLinks) {
+    const region = document.getElementById(link.hash.slice(1));
+    const size = totals.get(region) || 0;
+    const selected = !acrossRegions && link === activeRegion;
+    region.hidden = !size || !(acrossRegions || selected);
+    region.querySelector('h2').hidden = true;
+    link.querySelector('span').textContent = size;
+    if (selected) link.setAttribute('aria-current', 'location');
+    else link.removeAttribute('aria-current');
+  }
+  count.textContent = text ? matches.length + (matches.length === 1 ? ' bird' : ' birds') : '';
   noResults.hidden = matches.length !== 0;
 }
 
 // Without JavaScript, the links jump to the headings in the full list.
 function selectRegion() {
-  // Keep the current selection when following the site's skip or back-to-top links.
-  const target = regions.find(region => '#' + region.id === location.hash)
-    || (location.hash && activeRegion) || regions[0];
-  if (!target) return;
-  if (activeRegion && target !== activeRegion) {
-    if (viewer.open) viewer.close();
-    query.value = '';
-  }
-  activeRegion = target;
-  for (const region of regions) {
-    region.hidden = region !== activeRegion;
-    region.querySelector('h2').hidden = true;
-  }
-  for (const link of regionLinks) {
-    if (link.hash === '#' + activeRegion.id) link.setAttribute('aria-current', 'location');
-    else link.removeAttribute('aria-current');
-  }
+  if (location.hash === '#main' || location.hash === '#top') return;
+  if (viewer.open) viewer.close();
+  activeRegion = regionFromHash();
+  searchAll = false;
   searchBirds();
 }
 
-selectRegion();
+function searchEverywhere() {
+  searchAll = true;
+  searchBirds();
+}
+
+searchBirds();
 search.hidden = !activeRegion;
-query.addEventListener('input', searchBirds);
+query.addEventListener('input', searchEverywhere);
+allRegions.addEventListener('click', searchEverywhere);
+for (const link of regionLinks) {
+  // Clicking the current fragment again does not fire hashchange.
+  link.addEventListener('click', event => {
+    if (link.hash === location.hash && !event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey) {
+      event.preventDefault();
+      selectRegion();
+    }
+  });
+}
 window.addEventListener('hashchange', selectRegion);
-window.addEventListener('pageshow', selectRegion);
+window.addEventListener('pageshow', searchBirds);
 noResults.querySelector('button').addEventListener('click', () => {
   query.value = '';
   searchBirds();
@@ -68,7 +99,10 @@ noResults.querySelector('button').addEventListener('click', () => {
 function showDrawing(index) {
   current = (index + matches.length) % matches.length;
   const figure = matches[current].figure.cloneNode(true);
-  figure.querySelector('img').loading = 'eager';
+  const image = figure.querySelector('img');
+  image.removeAttribute('srcset');
+  image.removeAttribute('sizes');
+  image.loading = 'eager';
   art.replaceChildren(figure);
   previous.hidden = next.hidden = matches.length === 1;
 }

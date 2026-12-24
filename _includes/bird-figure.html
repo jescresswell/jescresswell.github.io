@@ -1,7 +1,17 @@
 <figure>
+  {% if include.lazy %}
+    {% assign small = include.bird.image | replace: '/birds/', '/bird-previews/320/' %}
+    {% assign large = include.bird.image | replace: '/birds/', '/bird-previews/640/' %}
+  {% endif %}
   <img src="{{ include.bird.image | relative_url | escape }}"
        width="{{ include.bird.width | default: 800 }}" height="{{ include.bird.height | default: 1000 }}"
-       {% if include.lazy %}loading="lazy"{% endif %}
+       {% if include.lazy %}
+         loading="lazy" decoding="async"
+         {% if include.image_paths contains small and include.image_paths contains large %}
+           srcset="{{ small | relative_url | escape }} 320w, {{ large | relative_url | escape }} 640w"
+           sizes="auto, (max-width: 700px) 43vw, (max-width: 980px) 29vw, 256px"
+         {% endif %}
+       {% endif %}
        alt="{{ include.bird.alt | default: include.bird.name | escape }}">
   <figcaption>{{ include.bird.name | escape }} <i lang="la">{{ include.bird.scientific | escape }}</i></figcaption>
 </figure>

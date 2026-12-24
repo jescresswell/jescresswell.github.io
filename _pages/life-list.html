@@ -6,12 +6,14 @@ redirect_from: /gallery/
 excerpt: Drawings of birds I have spotted over the years, grouped by region.
 ---
 {% assign regions = site.data.birds.sketches | group_by_exp: "entry", "entry[1].region" | where_exp: "region", "region.name != blank" | sort: "size" | reverse %}
+{% assign image_paths = site.static_files | map: 'path' %}
 <main id="main" class="wrap inner-page life-list">
   <header>
     <h1>{{ page.title }}</h1>
     <p>These drawings are AI-generated, but I checked them for anatomical realism. They reflect the birds I have spotted over the years. I hope to increase the number!</p>
     <div class="life-list-controls">
       <nav class="bird-regions" aria-label="Birds by region">
+        <button type="button" hidden>All <span></span></button>
         {% for region in regions %}
           <a href="#{{ region.name | slugify }}">{{ region.name | escape }} <span>{{ region.items | size }}</span></a>
         {% endfor %}
@@ -20,26 +22,28 @@ excerpt: Drawings of birds I have spotted over the years, grouped by region.
         <span role="status"></span>
         <label class="search">
           {% include icon.html name="search" %}
-          <input type="search" aria-label="Search birds by common or scientific name" placeholder="Search birds">
+          <input type="search" aria-label="Search all regions by common or scientific name" placeholder="Search all birds">
         </label>
       </div>
     </div>
   </header>
-  {% for region in regions %}
-    <section class="bird-region" id="{{ region.name | slugify }}" aria-label="{{ region.name | escape }}">
-      <h2>{{ region.name | escape }}</h2>
-      <ul class="bird-grid">
-        {% for entry in region.items %}
-          {% assign bird = entry[1] %}
-          <li>
-            <a href="{{ bird.image | relative_url | escape }}">
-              {% include bird-figure.html bird=bird lazy=true %}
-            </a>
-          </li>
-        {% endfor %}
-      </ul>
-    </section>
-  {% endfor %}
+  <div class="bird-results">
+    {% for region in regions %}
+      <section class="bird-region" id="{{ region.name | slugify }}" aria-label="{{ region.name | escape }}">
+        <h2>{{ region.name | escape }}</h2>
+        <ul class="bird-grid">
+          {% for entry in region.items %}
+            {% assign bird = entry[1] %}
+            <li data-region="{{ region.name | escape }}">
+              <a href="{{ bird.image | relative_url | escape }}">
+                {% include bird-figure.html bird=bird lazy=true image_paths=image_paths %}
+              </a>
+            </li>
+          {% endfor %}
+        </ul>
+      </section>
+    {% endfor %}
+  </div>
   <p class="bird-empty" hidden>No birds found. <button type="button" class="action">Clear search</button></p>
   <dialog class="bird-viewer" aria-label="Enlarged bird drawing">
     <button type="button" class="viewer-close" aria-label="Close" autofocus>{% include icon.html name="close" %}</button>

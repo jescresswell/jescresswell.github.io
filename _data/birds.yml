@@ -1,8 +1,9 @@
 # Set `bird: cardinal` in a paper's front matter, or omit it for the default.
 # To add a sketch, put it in images/birds/ and copy an entry below with a new key.
+# Run bash _scripts/build-previews.sh after adding or updating a drawing.
 # Set region to the sighting continent.
 # The Life List shows populated regions from most birds to fewest.
-# Use northern-cardinal-grapevine.webp as the style reference. Keep the loose
+# Use northern-cardinal.webp as the style reference. Keep the loose
 # pencil contours, faint blue construction lines and open, transparent interiors.
 # Reserve solid colour for small field marks. Vary the pose and habitat by species.
 # Images default to 800 x 1000. Set width and height for other proportions.
@@ -13,7 +14,7 @@ sketches:
     name: Blue Jay
     region: North America
     scientific: Cyanocitta cristata
-    image: /images/birds/blue-jay-study.webp
+    image: /images/birds/blue-jay.webp
     alt: Blue pencil outline of a blue jay perched on a branch with an orange maple leaf
     inset_caption: true
 
@@ -21,7 +22,7 @@ sketches:
     name: Northern Cardinal
     region: North America
     scientific: Cardinalis cardinalis
-    image: /images/birds/northern-cardinal-grapevine.webp
+    image: /images/birds/northern-cardinal.webp
     alt: Red pencil sketch of a male Northern Cardinal reaching for a cluster of wild grapes
 
   song-sparrow:
@@ -73,7 +74,7 @@ sketches:
     name: Red-breasted Merganser
     region: North America
     scientific: Mergus serrator
-    image: /images/birds/red-breasted-merganser-flight.webp
+    image: /images/birds/red-breasted-merganser.webp
     height: 640
     alt: A male Red-breasted Merganser banking over the waves with its green crest streaming behind it
 
@@ -337,7 +338,7 @@ sketches:
     name: Eastern Phoebe
     region: North America
     scientific: Sayornis phoebe
-    image: /images/birds/eastern-phoebe-wire.webp
+    image: /images/birds/eastern-phoebe.webp
     alt: An Eastern Phoebe perched almost head-on with its bill closed, dark wings framing a pale breast and a gently notched tail hanging below the wire
 
   great-blue-heron:

@@ -32,7 +32,12 @@
       {% endif %}
       {% if page.citation %}
         <section class="citation">
-          <h2>Recommended citation</h2>
+          <div class="citation-heading">
+            <h2>Recommended citation</h2>
+            <button type="button" class="action" data-copy-citation aria-live="polite" hidden>
+              {% include icon.html name="copy" %} <span>Copy citation</span>
+            </button>
+          </div>
           <p>{{ page.citation }}</p>
         </section>
       {% endif %}

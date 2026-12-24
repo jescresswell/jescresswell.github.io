@@ -10,6 +10,26 @@ if (printButton) {
   window.addEventListener('afterprint', () => closed.forEach(section => section.open = false));
 }
 
+const copyCitation = document.querySelector('[data-copy-citation]');
+if (copyCitation) {
+  const citation = copyCitation.closest('.citation').querySelector('p');
+  const label = copyCitation.querySelector('span');
+  let resetLabel;
+  copyCitation.hidden = false;
+  copyCitation.addEventListener('click', async () => {
+    clearTimeout(resetLabel);
+    try {
+      await navigator.clipboard.writeText(citation.textContent.trim().replace(/\s+/g, ' '));
+      label.textContent = 'Copied';
+    } catch {
+      // Clipboard access can be blocked by browser permissions or an insecure origin.
+      window.getSelection().selectAllChildren(citation);
+      label.textContent = 'Selected for manual copy';
+    }
+    resetLabel = setTimeout(() => { label.textContent = 'Copy citation'; }, 3000);
+  });
+}
+
 const filters = document.querySelector('.filters');
 if (filters) {
   const input = filters.querySelector('input');
