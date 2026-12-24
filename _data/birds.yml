@@ -112,14 +112,14 @@ sketches:
     scientific: Podiceps grisegena
     image: /images/birds/red-necked-grebe.webp
     height: 640
-    alt: A Red-necked Grebe in breeding plumage gliding across still water, its red neck reflected below
+    alt: A Red-necked Grebe gliding on still water, with a black cap, pale cheek and chestnut neck
 
   red-winged-blackbird:
     name: Red-winged Blackbird
     region: Canada
     scientific: Agelaius phoeniceus
     image: /images/birds/red-winged-blackbird.webp
-    alt: A male Red-winged Blackbird singing on a cattail with wings spread to show its red and yellow shoulders
+    alt: A male Red-winged Blackbird singing on a cattail, its drooping wings showing red and yellow shoulder patches
 
   house-sparrow:
     name: House Sparrow
@@ -491,7 +491,7 @@ sketches:
     scientific: Haliaeetus leucocephalus
     image: /images/birds/bald-eagle.webp
     height: 800
-    alt: A Bald Eagle swooping over a lake with wings raised and one foot skimming the surface
+    alt: A Bald Eagle banking overhead, its white head and fanned tail contrasting with its brown underside
 
   white-throated-sparrow:
     name: White-throated Sparrow
@@ -775,7 +775,7 @@ sketches:
     scientific: Fulica americana
     image: /images/birds/american-coot.webp
     height: 800
-    alt: An American Coot with a white bill and red eye striding past a tuft of grass on long greenish toes
+    alt: An American Coot with a white bill and red eye stepping past marsh grass on long, lobed greenish toes
 
   lesser-goldfinch:
     name: Lesser Goldfinch
@@ -1247,7 +1247,7 @@ sketches:
     scientific: Egretta novaehollandiae
     image: /images/birds/white-faced-heron.webp
     height: 800
-    alt: A White-faced Heron bending its long blue-grey neck to look into a shallow pool beside a mossy rock
+    alt: A White-faced Heron bending its blue-grey neck to peer into shallow water beside a small rock
 
   magpie-lark:
     name: Magpie-lark
