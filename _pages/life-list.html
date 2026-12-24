@@ -5,7 +5,7 @@ permalink: /life-list/
 redirect_from: /gallery/
 excerpt: Drawings of birds I have spotted over the years, grouped by region.
 ---
-{% assign regions = site.data.birds.sketches | group_by_exp: "entry", "entry[1].region" | where_exp: "region", "region.name != blank" %}
+{% assign regions = site.data.birds.sketches | group_by_exp: "entry", "entry[1].region" | where_exp: "region", "region.name != blank" | sort: "size" | reverse %}
 <main id="main" class="wrap inner-page life-list">
   <header>
     <h1>{{ page.title }}</h1>

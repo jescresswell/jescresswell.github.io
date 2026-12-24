@@ -1,7 +1,7 @@
 # Set `bird: cardinal` in a paper's front matter, or omit it for the default.
 # To add a sketch, put it in images/birds/ and copy an entry below with a new key.
 # Set region to the sighting continent, using Canada for North America.
-# The Life List shows populated regions in the order they first appear here.
+# The Life List shows populated regions from most birds to fewest.
 # Use northern-cardinal-grapevine.webp as the style reference. Keep the loose
 # pencil contours, faint blue construction lines and open, transparent interiors.
 # Reserve solid colour for small field marks. Vary the pose and habitat by species.
@@ -777,6 +777,14 @@ sketches:
     height: 800
     alt: An American Coot with a white bill and red eye striding past a tuft of grass on long greenish toes
 
+  lesser-goldfinch:
+    name: Lesser Goldfinch
+    region: Canada
+    scientific: Spinus psaltria
+    image: /images/birds/lesser-goldfinch.webp
+    height: 800
+    alt: A male Lesser Goldfinch with an olive back and yellow breast holding a tufted seed on a bending stem
+
   common-swift:
     name: Common Swift
     region: Europe
@@ -1513,3 +1521,40 @@ sketches:
     scientific: Suthora webbiana
     image: /images/birds/vinous-throated-parrotbill.webp
     alt: A Vinous-throated Parrotbill with a cinnamon crown and pink throat gripping a tall reed
+
+  brown-eared-bulbul:
+    name: Brown-eared Bulbul
+    region: Asia
+    scientific: Hypsipetes amaurotis
+    image: /images/birds/brown-eared-bulbul.webp
+    alt: A Brown-eared Bulbul looking over its shoulder on a bare branch, showing a chestnut patch behind its eye
+
+  light-vented-bulbul:
+    name: Light-vented Bulbul
+    region: Asia
+    scientific: Pycnonotus sinensis
+    image: /images/birds/light-vented-bulbul.webp
+    alt: A Light-vented Bulbul perched on a wooden post with a black crown, white nape and olive-edged wings
+
+  chinese-egret:
+    name: Chinese Egret
+    region: Asia
+    scientific: Egretta eulophotes
+    image: /images/birds/chinese-egret.webp
+    height: 800
+    alt: A Chinese Egret standing in shallow water with a golden bill, pale blue lores and fine white plumes behind its head
+
+  barn-swallow:
+    name: Barn Swallow
+    region: Asia
+    scientific: Hirundo rustica
+    image: /images/birds/barn-swallow.webp
+    alt: A Barn Swallow perched on a wire with a rusty throat, broken blue breast band and two slim tail streamers
+
+  oriental-magpie-robin:
+    name: Oriental Magpie-Robin
+    region: Asia
+    scientific: Copsychus saularis
+    image: /images/birds/oriental-magpie-robin.webp
+    height: 800
+    alt: A male Oriental Magpie-Robin singing from a stone with its tail raised and a white stripe along its dark wing
