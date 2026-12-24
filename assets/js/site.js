@@ -12,21 +12,25 @@ if (printButton) {
 
 const copyCitation = document.querySelector('[data-copy-citation]');
 if (copyCitation) {
-  const citation = copyCitation.closest('.citation').querySelector('p');
+  const bibtex = copyCitation.closest('.citation').querySelector('pre');
   const label = copyCitation.querySelector('span');
+  const defaultLabel = label.textContent;
   let resetLabel;
   copyCitation.hidden = false;
   copyCitation.addEventListener('click', async () => {
     clearTimeout(resetLabel);
     try {
-      await navigator.clipboard.writeText(citation.textContent.trim().replace(/\s+/g, ' '));
+      await navigator.clipboard.writeText(bibtex.textContent);
+      bibtex.hidden = true;
       label.textContent = 'Copied';
     } catch {
       // Clipboard access can be blocked by browser permissions or an insecure origin.
-      window.getSelection().selectAllChildren(citation);
+      bibtex.hidden = false;
+      bibtex.focus();
+      window.getSelection().selectAllChildren(bibtex);
       label.textContent = 'Selected for manual copy';
     }
-    resetLabel = setTimeout(() => { label.textContent = 'Copy citation'; }, 3000);
+    resetLabel = setTimeout(() => { label.textContent = defaultLabel; }, 3000);
   });
 }
 

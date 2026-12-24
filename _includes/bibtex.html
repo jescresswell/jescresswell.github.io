@@ -1,0 +1,38 @@
+{%- assign id = page.url | split: '/' | last -%}
+{%- assign year = page.date | date: '%Y' -%}
+{%- assign authors = page.authors | strip_html | strip | remove: '*' | replace: ', and ', ', ' | replace: ' et al.', ', others' | replace: ', ', ',' | split: ',' -%}
+{%- comment -%}Protect capitalization of names such as MaskSQL in sentence-case styles.{%- endcomment -%}
+{%- assign protected_title = page.title | strip | prepend: '{' | append: '}' -%}
+{%- assign surname = authors | first | split: ' ' | last | downcase -%}
+{%- assign slug = id | split: '-' | slice: 2, id.size | join: '' | downcase -%}
+{%- assign venue = page.venue | strip_html | strip -%}
+{%- assign last_word = venue | split: ' ' | last -%}
+{%- if last_word == year -%}
+  {%- assign venue = venue | remove: year | strip -%}
+{%- endif -%}
+{%- if site.data.bibtex.journals contains venue -%}
+  {%- assign type = 'article' -%}
+{%- elsif venue contains 'Doctoral Thesis' -%}
+  {%- assign type = 'phdthesis' -%}
+{%- elsif venue == 'arXiv preprint' -%}
+  {%- assign type = 'misc' -%}
+{%- else -%}
+  {%- assign type = 'inproceedings' -%}
+{%- endif -%}
+@{{ type }}{ {{- surname }}{{ year }}{{ slug }},
+  author = { {{- authors | join: ' and ' -}} },
+  title = { {{- protected_title -}} },
+{% case type -%}
+{% when 'article' %}  journal = { {{- venue -}} },
+{% when 'phdthesis' %}  school = { {{- venue | remove: 'Doctoral Thesis' | strip -}} },
+{% when 'misc' %}  archivePrefix = {arXiv},
+  eprint = { {{- page.paperurl | split: '/' | last -}} },
+{% else %}  booktitle = { {{- venue -}} },
+{% endcase -%}
+{% for field in site.data.bibtex.fields[id] %}  {{ field[0] }} = { {{- field[1] -}} },
+{% endfor -%}
+{% if page.paperurl contains '/10.' %}  doi = {10.{{ page.paperurl | split: '/10.' | last }}},
+{% endif -%}
+{% if page.paperurl %}  url = { {{- page.paperurl -}} },
+{% endif %}  year = { {{- year -}} }
+}

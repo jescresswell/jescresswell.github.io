@@ -279,6 +279,12 @@ select { padding: 0 25px 0 11px; cursor: pointer; }
   margin-bottom: 12px;
 }
 .citation-heading h2 { margin: 0; }
+.citation pre {
+  padding: 1rem;
+  background: var(--tint);
+  white-space: pre-wrap;
+  font-size: .875rem;
+}
 .pagination { display: flex; justify-content: space-between; }
 .back .icon { transform: rotate(180deg); }
 .next { margin-left: auto; }

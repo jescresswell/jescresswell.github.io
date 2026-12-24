@@ -35,10 +35,12 @@
           <div class="citation-heading">
             <h2>Recommended citation</h2>
             <button type="button" class="action" data-copy-citation aria-live="polite" hidden>
-              {% include icon.html name="copy" %} <span>Copy citation</span>
+              {% include icon.html name="copy" %} <span>Copy BibTeX</span>
             </button>
           </div>
           <p>{{ page.citation }}</p>
+          {% capture bibtex %}{% include bibtex.html %}{% endcapture %}
+          <pre hidden tabindex="0" aria-label="BibTeX citation">{{ bibtex | strip | escape_once }}</pre>
         </section>
       {% endif %}
     </div>

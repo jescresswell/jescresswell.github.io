@@ -1,0 +1,33 @@
+# Conference and workshop papers use inproceedings by default.
+# Journal names omit a trailing publication year.
+journals:
+  - Journal of High Energy Physics
+  - "Journal of Physics A: Mathematical and Theoretical"
+  - Nature Communications
+  - Physical Review A
+  - Physical Review D
+  - Proceedings on Privacy Enhancing Technologies
+  - Reports on Progress in Physics
+  - Scientific Reports
+  - Transactions on Machine Learning Research
+
+# Volume, issue and article numbers from the existing citations, keyed by permalink.
+fields:
+  2015-04-lorenz-gauge-quantization: {volume: 91, pages: "084008"}
+  2017-11-kinematic-space-conical-defects: {volume: 2017, number: 11, pages: 155}
+  2018-02-universal-entanglement-timescale-renyi: {volume: 97, pages: "022317"}
+  2019-01-perturbative-expansion-negativity: {volume: 99, pages: "012322"}
+  2019-03-holographic-relations-ope-blocks: {volume: 2019, number: 3, pages: 58}
+  2020-02-operational-symmetries: {volume: 53, pages: "095304"}
+  2021-12-conformal-embedding-flows: {volume: 34}
+  2022-02-fl-dp-medical-image-analysis: {volume: 12, pages: 1953}
+  2023-05-proxyfl: {volume: 14, pages: 2899}
+  2023-06-exposing-flaws: {volume: 36}
+  2024-12-flipd: {volume: 37}
+  2025-11-calochal: {volume: 88, pages: 116201}
+  2025-12-causalpfn: {volume: 38}
+  2025-12-docsumm: {volume: 38}
+  2025-12-tabdpt: {volume: 38}
+  2026-12-agent-error: {volume: 39}
+  2026-12-burden-fairness: {volume: 39}
+  2026-12-interactions: {volume: 39}
