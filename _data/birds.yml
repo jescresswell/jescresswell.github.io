@@ -1596,3 +1596,72 @@ sketches:
     scientific: Pica serica
     image: /images/birds/oriental-magpie.webp
     alt: An Oriental Magpie looking back from a wooden rail, with black shoulders, a small white patch, blue wings and a long black tail
+
+  spotted-dove:
+    name: Spotted Dove
+    region: Asia
+    scientific: Spilopelia chinensis
+    image: /images/birds/spotted-dove.webp
+    height: 800
+    alt: A Spotted Dove with a white-spotted black collar stepping towards seeds on the ground
+
+  eurasian-tree-sparrow:
+    name: Eurasian Tree Sparrow
+    region: Asia
+    scientific: Passer montanus
+    image: /images/birds/eurasian-tree-sparrow.webp
+    alt: A Eurasian Tree Sparrow with a chestnut cap and black cheek patch perched on the rim of a terracotta pot
+
+  house-crow:
+    name: House Crow
+    region: Asia
+    scientific: Corvus splendens
+    image: /images/birds/house-crow.webp
+    height: 800
+    alt: A House Crow banking in flight with a grey collar, outstretched wings and fanned tail feathers
+
+  yellow-bittern:
+    name: Yellow Bittern
+    region: Asia
+    scientific: Botaurus sinensis
+    image: /images/birds/yellow-bittern.webp
+    height: 800
+    alt: A Yellow Bittern gripping two reeds and leaning forward with its long bill angled towards the water
+
+  yellow-vented-bulbul:
+    name: Yellow-vented Bulbul
+    region: Asia
+    scientific: Pycnonotus goiavier
+    image: /images/birds/yellow-vented-bulbul.webp
+    alt: A Yellow-vented Bulbul with a white eyebrow and yellow feathers beneath its tail perched on a twig with two red berries
+
+  common-myna:
+    name: Common Myna
+    region: Asia
+    scientific: Acridotheres tristis
+    image: /images/birds/common-myna.webp
+    height: 800
+    alt: A Common Myna with a yellow patch around its eye stepping through short grass
+
+  javan-myna:
+    name: Javan Myna
+    region: Asia
+    scientific: Acridotheres javanicus
+    image: /images/birds/javan-myna.webp
+    alt: A Javan Myna with a pale yellow eye and a tuft above its bill perched on the rib of a banana leaf
+
+  white-breasted-waterhen:
+    name: White-breasted Waterhen
+    region: Asia
+    scientific: Amaurornis phoenicurus
+    image: /images/birds/white-breasted-waterhen.webp
+    height: 800
+    alt: A White-breasted Waterhen lifting its long yellow toes above the water beside a few leaves of duckweed
+
+  red-junglefowl:
+    name: Red Junglefowl
+    region: Asia
+    scientific: Gallus gallus
+    image: /images/birds/red-junglefowl.webp
+    height: 800
+    alt: A male Red Junglefowl with a red comb, golden neck feathers and an arched tail standing among fallen leaves
