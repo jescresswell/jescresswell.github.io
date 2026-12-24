@@ -1558,3 +1558,41 @@ sketches:
     image: /images/birds/oriental-magpie-robin.webp
     height: 800
     alt: A male Oriental Magpie-Robin singing from a stone with its tail raised and a white stripe along its dark wing
+
+  taiwan-barbet:
+    name: Taiwan Barbet
+    region: Asia
+    scientific: Psilopogon nuchalis
+    image: /images/birds/taiwan-barbet.webp
+    height: 800
+    alt: A Taiwan Barbet with a blue cheek, yellow throat and red markings perched beside two green figs
+
+  crested-serpent-eagle:
+    name: Crested Serpent-Eagle
+    region: Asia
+    scientific: Spilornis cheela
+    image: /images/birds/crested-serpent-eagle.webp
+    height: 800
+    alt: A Crested Serpent-Eagle banking overhead with pale bands across its broad wings and short fanned tail
+
+  black-bulbul:
+    name: Black Bulbul
+    region: Asia
+    scientific: Hypsipetes leucocephalus
+    image: /images/birds/black-bulbul.webp
+    alt: A Black Bulbul with a dark crest and red bill gripping a sloping wire with red feet
+
+  taiwan-scimitar-babbler:
+    name: Taiwan Scimitar-Babbler
+    region: Asia
+    scientific: Pomatorhinus musicus
+    image: /images/birds/taiwan-scimitar-babbler.webp
+    height: 800
+    alt: A Taiwan Scimitar-Babbler with a pale iris, white eyebrow and curved bill stepping over a curled leaf
+
+  oriental-magpie:
+    name: Oriental Magpie
+    region: Asia
+    scientific: Pica serica
+    image: /images/birds/oriental-magpie.webp
+    alt: An Oriental Magpie looking back from a wooden rail, with black shoulders, a small white patch, blue wings and a long black tail
