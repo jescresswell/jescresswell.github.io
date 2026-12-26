@@ -786,6 +786,38 @@ sketches:
     height: 800
     alt: A male Lesser Goldfinch with an olive back and yellow breast holding a tufted seed on a bending stem
 
+  greater-scaup:
+    name: Greater Scaup
+    region: North America
+    scientific: Aythya marila
+    image: /images/birds/greater-scaup.webp
+    height: 400
+    alt: A male Greater Scaup floating low on the water, with a rounded dark head, yellow eye and pale blue bill
+
+  green-winged-teal:
+    name: Green-winged Teal
+    region: North America
+    scientific: Anas crecca
+    image: /images/birds/green-winged-teal.webp
+    height: 533
+    alt: A male Green-winged Teal standing beside a few tufts of grass, with a green stripe sweeping back across its chestnut head
+
+  northern-pintail:
+    name: Northern Pintail
+    region: North America
+    scientific: Anas acuta
+    image: /images/birds/northern-pintail.webp
+    height: 533
+    alt: A male Northern Pintail in flight with raised wings, a white stripe up its neck and long central tail feathers
+
+  redhead:
+    name: Redhead
+    region: North America
+    scientific: Aythya americana
+    image: /images/birds/redhead.webp
+    height: 731
+    alt: A male Redhead swimming toward the viewer with its copper-coloured head turned to the right
+
   common-swift:
     name: Common Swift
     region: Europe
