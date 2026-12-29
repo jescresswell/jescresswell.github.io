@@ -1481,6 +1481,14 @@ sketches:
     height: 800
     alt: A Nankeen Night Heron crouching on a branch with its black crown tucked low against its cinnamon back
 
+  eastern-whipbird:
+    name: Eastern Whipbird
+    region: Australia
+    scientific: Psophodes olivaceus
+    image: /images/birds/eastern-whipbird.webp
+    height: 510
+    alt: An Eastern Whipbird stepping across a mossy rock, with a raised black crest, white cheek patch and long olive tail
+
   gray-backed-thrush:
     name: Gray-backed Thrush
     region: Asia
